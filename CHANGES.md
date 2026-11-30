@@ -7,6 +7,8 @@
 - Avoid slowdowns and out-of-memory errors with GAP 4.17 or later, caused by
   undecidable membership checks in `PreImagesRepresentative` and related
   operations (e.g. `GroupNucleus` would take minutes instead of milliseconds)
+- Convert the manual from plain TeX to GAPDoc; the test suite now runs its
+  examples
 - A bunch of janitorial changes
 
 ## 1.3.3 (2025-01-08)

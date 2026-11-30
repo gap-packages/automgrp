@@ -1,3 +1,14 @@
+## Unreleased
+
+- Require GAP 4.13 or later
+- `AutomGrp2FR` and `FR2AutomGrp` are now automatically made available as
+  soon as both automgrp and FR are loaded, in either order (previously FR
+  had to be loaded first)
+- Avoid slowdowns and out-of-memory errors with GAP 4.17 or later, caused by
+  undecidable membership checks in `PreImagesRepresentative` and related
+  operations (e.g. `GroupNucleus` would take minutes instead of milliseconds)
+- A bunch of janitorial changes
+
 ## 1.3.3 (2025-01-08)
 
 - Change how Projection is implemented, to avoid causing warnings in

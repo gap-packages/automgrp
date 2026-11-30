@@ -1,3 +1,8 @@
+## Unreleased
+
+- Convert the manual from plain TeX to GAPDoc; the test suite now runs its
+  examples
+
 ## 1.3.3 (2025-01-08)
 
 - Change how Projection is implemented, to avoid causing warnings in

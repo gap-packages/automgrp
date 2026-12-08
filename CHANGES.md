@@ -1,4 +1,4 @@
-## Unreleased
+## 1.4.0 (2026-12-08)
 
 - Require GAP 4.13 or later
 - `AutomGrp2FR` and `FR2AutomGrp` are now automatically made available as

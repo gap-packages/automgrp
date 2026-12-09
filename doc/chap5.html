@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<title>GAP (AutomGrp) - Chapter 5: Miscellaneous</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="GAPDoc2HTML" />
+<link rel="stylesheet" type="text/css" href="manual.css" />
+<script src="manual.js" type="text/javascript"></script>
+<script type="text/javascript">overwriteStyle();</script>
+</head>
+<body class="chap5"  onload="jscontent()">
+
+
+<div class="chlinktop"><span class="chlink1">Goto Chapter: </span><a href="chap0.html">Top</a>  <a href="chap1.html">1</a>  <a href="chap2.html">2</a>  <a href="chap3.html">3</a>  <a href="chap4.html">4</a>  <a href="chap5.html">5</a>  <a href="chapBib.html">Bib</a>  <a href="chapInd.html">Ind</a>  </div>
+
+<div class="chlinkprevnexttop">&nbsp;<a href="chap0.html">[Top of Book]</a>&nbsp;  <a href="chap0.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap4.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chapBib.html">[Next Chapter]</a>&nbsp;  </div>
+
+<p id="mathjaxlink" class="pcenter"><a href="chap5_mj.html">[MathJax on]</a></p>
+<p><a id="X7C5563A37D566DA5" name="X7C5563A37D566DA5"></a></p>
+<div class="ChapSects"><a href="chap5.html#X7C5563A37D566DA5">5 <span class="Heading">Miscellaneous</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap5.html#X80B294D5816A0BFD">5.1 <span class="Heading">Converters to and from FR package</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X817AA6B680308DE8">5.1-1 FR2AutomGrp</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X825E829E83C6CB24">5.1-2 AutomGrp2FR</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap5.html#X82EAC5E57CAA5FC5">5.2 <span class="Heading">Trees</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X79F3155B83B53B29">5.2-1 NumberOfVertex</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X784BAFFA85BF120B">5.2-2 VertexNumber</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap5.html#X780F216783733E91">5.3 <span class="Heading">Some predefined groups</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X8169C880799B1FE4">5.3-1 GrigorchukGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7BFFA3CD81803AEC">5.3-2 UniversalGrigorchukGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X85E738C87A09ED16">5.3-3 Basilica</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X79B2B3D27AC93D62">5.3-4 Lamplighter</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X87B71548821A6E19">5.3-5 AddingMachine</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7F7BC8167FCF00D2">5.3-6 InfiniteDihedral</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7C286D3A84790ECE">5.3-7 AleshinGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7AE6FC5787D71A80">5.3-8 Bellaterra</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X85442A5885413D94">5.3-9 SushchanskyGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7E3A1C33838867FE">5.3-10 Hanoi3</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X8459FE8A7C0B4D9E">5.3-11 GuptaSidki3Group</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X87069A457D78965B">5.3-12 GuptaFabrikowskiGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X78E920B18720BC12">5.3-13 BartholdiGrigorchukGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7FAA82C4840914D2">5.3-14 GrigorchukErschlerGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X78C8F5A18462D3E2">5.3-15 BartholdiNonunifExponGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7EDE210879A4CC7D">5.3-16 IMG_z2plusI</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7F96F08B7D45395A">5.3-17 Airplane</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X7AD05B958175F017">5.3-18 TwoStateSemigroupOfIntermediateGrowth</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap5.html#X79D587257BEE1371">5.3-19 UniversalD_omega</a></span>
+</div></div>
+</div>
+
+<h3>5 <span class="Heading">Miscellaneous</span></h3>
+
+<p>In this chapter we present the functionality that does not quite fit in other chapters and the list of predefined groups and semigroups.</p>
+
+<p><a id="X80B294D5816A0BFD" name="X80B294D5816A0BFD"></a></p>
+
+<h4>5.1 <span class="Heading">Converters to and from FR package</span></h4>
+
+<p><a id="X817AA6B680308DE8" name="X817AA6B680308DE8"></a></p>
+
+<h5>5.1-1 FR2AutomGrp</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FR2AutomGrp</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>This operation is designed to convert data structures defined in FR package written by Laurent Bartholdi to corresponding structures in AutomGrp package. Currently it is implemented for functionally recursive groups, semigroups, and their sub(semi)groups and elements.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FZ := FRGroup("t=&lt;,t&gt;[2,1]");</span>
+&lt;state-closed group over [ 1 .. 2 ] with 1 generator&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AZ := FR2AutomGrp(FZ);</span>
+&lt; t &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(AZ);</span>
+&lt; t = (1, t)(1,2) &gt;
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">i4 := FRMonoid("s=(1,2)","f=&lt;s,f&gt;[1,1]");</span>
+&lt;state-closed monoid over [ 1 .. 2 ] with 2 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Ai4 := FR2AutomGrp(i4);</span>
+&lt; 1, s, f &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(Ai4);</span>
+&lt; 1 = (1, 1), 
+  s = (1, 1)(1,2), 
+  f = (s, f)[1,1] &gt;
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := FRGroup("a=&lt;a*b^-2,b^3&gt;(1,2)","b=&lt;b^-1*a,1&gt;");</span>
+&lt;state-closed group over [ 1 .. 2 ] with 2 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AS := FR2AutomGrp(S);</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(AS);</span>
+&lt; a = (a*b^-2, b^3)(1,2), 
+  b = (b^-1*a, 1) &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AssignGeneratorVariables(S);</span>
+#I  Global variable `a' is already defined and will be overwritten
+#I  Global variable `b' is already defined and will be overwritten
+#I  Assigned the global variables [ "a", "b" ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">x := a^3*b*a^-2;</span>
+&lt;2|a^3*b*a^-2&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfFRElement(x);</span>
+[ [ &lt;2|a*b^-2&gt;, &lt;2|b^3*a^2*b^-1*a^-1&gt; ], [ 2, 1 ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">y := FR2AutomGrp(x);</span>
+a^3*b*a^-2
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Decompose(y);</span>
+(a*b^-2, b^3*a^2*b^-1*a^-1)(1,2)
+</pre></div>
+
+<p><a id="X825E829E83C6CB24" name="X825E829E83C6CB24"></a></p>
+
+<h5>5.1-2 AutomGrp2FR</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomGrp2FR</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>This operation is designed to convert data structures defined in AutomGrp to corresponding structures in the <code class="code">FR</code> package written by Laurent Bartholdi. Currently it is implemented for automaton and self-similar (or, functionally recursive in L.Bartholdi's terminology) groups, semigroups, their sub(semi)groups and elements.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G:=AutomatonGroup("a=(b,a)(1,2),b=(a,b)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FG := AutomGrp2FR(G);</span>
+&lt;state-closed group over [ 1 .. 2 ] with 2 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfFRElement(FG.1);</span>
+[ [ &lt;2|b&gt;, &lt;2|a&gt; ], [ 2, 1 ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfFRElement(FG.2);</span>
+[ [ &lt;2|a&gt;, &lt;2|b&gt; ], [ 1, 2 ] ]
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SelfSimilarGroup("a=(a*b^-2,b)(1,2),b=(b^2,a*b*a^-2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">F := AutomGrp2FR(G);</span>
+&lt;state-closed group over [ 1 .. 2 ] with 2 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfFRElement(F.1);</span>
+[ [ &lt;2|a*b^-2&gt;, &lt;2|b&gt; ], [ 2, 1 ] ]
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(b,a)(1,2),b=(a,b),c=(c,a)(1,2)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := Group([a*b,b*c^-2,a]);</span>
+&lt; a*b, b*c^-2, a &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FH := AutomGrp2FR(H);</span>
+&lt;recursive group over [ 1 .. 2 ] with 3 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfFRElement(FH.1);</span>
+[ [ &lt;2|b^2&gt;, &lt;2|a^2&gt; ], [ 2, 1 ] ]
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SelfSimilarSemigroup("a=(a*b^2,b*a)[1,1],b=(b,a*b*a)(1,2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := AutomGrp2FR(G);</span>
+&lt;state-closed semigroup over [ 1 .. 2 ] with 2 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfFRElement(S.1);</span>
+[ [ &lt;2|a*b^2&gt;, &lt;2|b*a&gt; ], [ 1, 1 ] ]
+</pre></div>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(b,a)(1,2),b=(a,b),c=(c,a)(1,2)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Decompose(a*b^-2);</span>
+(b^-1, a^-1)(1,2)
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">x := AutomGrp2FR(a*b^-2);</span>
+&lt;2|a*b^-2&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DecompositionOfFRElement(x);</span>
+[ [ &lt;2|b^-1&gt;, &lt;2|a^-1&gt; ], [ 2, 1 ] ]
+</pre></div>
+
+<p><a id="X82EAC5E57CAA5FC5" name="X82EAC5E57CAA5FC5"></a></p>
+
+<h4>5.2 <span class="Heading">Trees</span></h4>
+
+<p><a id="X79F3155B83B53B29" name="X79F3155B83B53B29"></a></p>
+
+<h5>5.2-1 NumberOfVertex</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; NumberOfVertex</code>( <var class="Arg">ver</var>, <var class="Arg">deg</var> )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
+<p>One can naturally enumerate all the vertices of the <span class="SimpleMath">n</span>-th level of the tree by the numbers <span class="SimpleMath">1,...,<var class="Arg">deg</var>^n</span>. This function returns the number that corresponds to the vertex <var class="Arg">ver</var> of the <var class="Arg">deg</var>-ary tree. The vertex can be defined either as a list or as a string.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">NumberOfVertex([1,2,1,2], 2);</span>
+6
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">NumberOfVertex("333", 3);</span>
+27
+</pre></div>
+
+<p><a id="X784BAFFA85BF120B" name="X784BAFFA85BF120B"></a></p>
+
+<h5>5.2-2 VertexNumber</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; VertexNumber</code>( <var class="Arg">num</var>, <var class="Arg">lev</var>, <var class="Arg">deg</var> )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
+<p>One can naturally enumerate all the vertices of the <var class="Arg">lev</var>-th level of the <var class="Arg">deg</var>-ary tree by the numbers <span class="SimpleMath">1,...,<var class="Arg">deg</var>^n</span>. This function returns the vertex of this level that has number <var class="Arg">num</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">VertexNumber(1, 3, 2);</span>
+[ 1, 1, 1 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">VertexNumber(4, 4, 3);</span>
+[ 1, 1, 2, 1 ]
+</pre></div>
+
+<p><a id="X780F216783733E91" name="X780F216783733E91"></a></p>
+
+<h4>5.3 <span class="Heading">Some predefined groups</span></h4>
+
+<p>Several groups are predefined as fields in the global variable <code class="code">AG_Groups</code>. Here is how to access, for example, Grigorchuk group</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G:=AG_Groups.GrigorchukGroup;</span>
+&lt; a, b, c, d &gt;
+</pre></div>
+
+<p>To perform operations with elements of <code class="code">G</code> one can use <code class="code">AssignGeneratorVariables</code> function.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AssignGeneratorVariables(G);</span>
+#I  Global variable `a' is already defined and will be overwritten
+#I  Global variable `b' is already defined and will be overwritten
+#I  Global variable `c' is already defined and will be overwritten
+#I  Global variable `d' is already defined and will be overwritten
+#I  Assigned the global variables [ a, b, c, d ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Decompose(a*b);</span>
+(c, a)(1,2)
+</pre></div>
+
+<p>Below is a list of all predefined groups with short description and references.</p>
+
+<p><a id="X8169C880799B1FE4" name="X8169C880799B1FE4"></a></p>
+
+<h5>5.3-1 GrigorchukGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GrigorchukGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the first Grigorchuk group, an infinite 2-group of intermediate growth constructed in <a href="chapBib.html#biBGri80">[Gri80]</a> (see <a href="chapBib.html#biBGri05">[Gri05]</a> for a survey on this group). It is defined as the group generated by the automaton</p>
+
+<p class="pcenter">a=(1,1)(1,2), b=(a,c), c=(a,d), d=(1,b).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.GrigorchukGroup</code></p>
+
+<p><a id="X7BFFA3CD81803AEC" name="X7BFFA3CD81803AEC"></a></p>
+
+<h5>5.3-2 UniversalGrigorchukGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UniversalGrigorchukGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the universal group for the family of groups <span class="SimpleMath">G_ω</span> (see <a href="chapBib.html#biBGri84">[Gri84]</a>). It is defined as a group acting on the 6-ary tree, generated by the automaton</p>
+
+<p class="pcenter">a=(1,1,1,1,1,1)(1,2), b=(a,a,1,b,b,b), c=(a,1,a,c,c,c), d=(1,a,a,d,d,d).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.UniversalGrigorchukGroup</code></p>
+
+<p><a id="X85E738C87A09ED16" name="X85E738C87A09ED16"></a></p>
+
+<h5>5.3-3 Basilica</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Basilica</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the Basilica group. It was first studied in <a href="chapBib.html#biBGZ02a">[GZ02a]</a> and <a href="chapBib.html#biBGZ02b">[GZ02b]</a>. Later it became the first example of amenable, but not subexponentially amenable group (see <a href="chapBib.html#biBBV05">[BV05]</a>). It is the iterated monodromy group of the map <span class="SimpleMath">f(z)=z^2-1</span>. It is generated by the automaton</p>
+
+<p class="pcenter">u=(v,1)(1,2), v=(u,1).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.Basilica</code></p>
+
+<p><a id="X79B2B3D27AC93D62" name="X79B2B3D27AC93D62"></a></p>
+
+<h5>5.3-4 Lamplighter</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Lamplighter</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the lamplighter group. This group was the key ingredient in the counterexample to the strong Atiyah conjecture (see <a href="chapBib.html#biBGLSZ00">[GLSZ00]</a>). It is generated by the automaton</p>
+
+<p class="pcenter">a=(a,b)(1,2), b=(a,b).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.Lamplighter</code></p>
+
+<p><a id="X87B71548821A6E19" name="X87B71548821A6E19"></a></p>
+
+<h5>5.3-5 AddingMachine</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AddingMachine</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the free abelian group of rank 1 (see <a href="chapBib.html#biBGNS00">[GNS00]</a>) generated by the automaton</p>
+
+<p class="pcenter">a=(1,a)(1,2).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.AddingMachine</code></p>
+
+<p><a id="X7F7BC8167FCF00D2" name="X7F7BC8167FCF00D2"></a></p>
+
+<h5>5.3-6 InfiniteDihedral</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; InfiniteDihedral</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the infinite dihedral group (see <a href="chapBib.html#biBGNS00">[GNS00]</a>) generated by the automaton</p>
+
+<p class="pcenter">a=(a,a)(1,2), b=(b,a).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.InfiniteDihedral</code></p>
+
+<p><a id="X7C286D3A84790ECE" name="X7C286D3A84790ECE"></a></p>
+
+<h5>5.3-7 AleshinGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AleshinGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is a group generated by the Aleshin automaton (see <a href="chapBib.html#biBAle83">[Ale83]</a>) defined by the following wreath recursion:</p>
+
+<p class="pcenter">a=(b,c)(1,2), b=(c,b)(1,2), c=(a,a).</p>
+
+<p>It is isomorphic to the free group of rank 3 as was proved by M.Vorobets and Y.Vorobets (see <a href="chapBib.html#biBVV05">[VV07]</a>). The group is stored in the global variable <code class="code">AG_Groups.AleshinGroup</code></p>
+
+<p><a id="X7AE6FC5787D71A80" name="X7AE6FC5787D71A80"></a></p>
+
+<h5>5.3-8 Bellaterra</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Bellaterra</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is a group generated by the Aleshin automaton (see <a href="chapBib.html#biBAle83">[Ale83]</a>) defined by the following wreath recursion:</p>
+
+<p class="pcenter">a=(c,c)(1,2), b=(a,b), c=(b,a).</p>
+
+<p>It is isomorphic to the free product of 3 cyclic groups of order 2 (see <a href="chapBib.html#biBBGK07">[BGK+09]</a>). The group is stored in the global variable <code class="code">AG_Groups.Bellaterra</code></p>
+
+<p><a id="X85442A5885413D94" name="X85442A5885413D94"></a></p>
+
+<h5>5.3-9 SushchanskyGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SushchanskyGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the self-similar closure of the faithful level-transitive action of the Sushchansky group on the ternary tree. The original groups constructed in <a href="chapBib.html#biBSus79">[Sus79]</a> are infinite <span class="SimpleMath">p</span>-groups of intermediate growth acting on the <span class="SimpleMath">p</span>-ary tree. In <a href="chapBib.html#biBBS07">[BS07]</a> the action of these groups on the tree was simplified, so that, in particular, the self-similar closure of one of the 3-groups is generated by the automaton</p>
+
+<p class="pcenter">A=(1,1,1)(1,2,3), A^2=(1,1,1)(1,3,2), B=(r_1,q_1,A),</p>
+
+<p class="pcenter">r_1=(r_2,A,1), r_2=(r_3,1,1), r_3=(r_4,1,1),</p>
+
+<p class="pcenter">r_4=(r_5,A,1), r_5=(r_6,A^2,1), r_6=(r_7,A,1),</p>
+
+<p class="pcenter">r_7=(r_8,A,1), r_8=(r_9,A,1), r_9=(r_1,A^2,1),</p>
+
+<p class="pcenter">q_1=(q_2,1,1), q_2=(q_3,A,1), q_3=(q_1,A,1).</p>
+
+<p>The group <span class="SimpleMath">⟨ A,B⟩</span> is isomorphic to the original Sushchansky 3-group. The group is stored in the global variable <code class="code">AG_Groups.SushchanskyGroup</code></p>
+
+<p><a id="X7E3A1C33838867FE" name="X7E3A1C33838867FE"></a></p>
+
+<h5>5.3-10 Hanoi3</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Hanoi3</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Hanoi4</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>Groups related to the Hanoi towers game on 3 and 4 pegs correspondingly (see <a href="chapBib.html#biBGS06a">[G{Š}06]</a> and <a href="chapBib.html#biBGS06b">[G{Š}08]</a>). For 3 pegs <code class="code">Hanoi3</code> is generated by the automaton</p>
+
+<p class="pcenter">a_{23}=(a_{23},1,1)(2,3), a_{13}=(1,a_{13},1)(1,3), a_{12}=(1,1,a_{12})(1,2),</p>
+
+<p>while the automaton generating <code class="code">Hanoi4</code> is</p>
+
+<p class="pcenter">a_{12}=(1,1,a_{12},a_{12})(1,2), a_{13}=(1,a_{13},1,a_{13})(1,3), a_{14}=(1,a_{14},a_{14},1)(1,4),</p>
+
+<p class="pcenter">a_{23}=(a_{23},1,1,a_{23})(2,3), a_{24}=(a_{24},1,a_{24},1)(2,4), a_{34}=(a_{34},a_{34},1,1)(3,4).</p>
+
+<p>The groups are stored in the global variables <code class="code">AG_Groups.Hanoi3</code> and <code class="code">AG_Groups.Hanoi4</code></p>
+
+<p><a id="X8459FE8A7C0B4D9E" name="X8459FE8A7C0B4D9E"></a></p>
+
+<h5>5.3-11 GuptaSidki3Group</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GuptaSidki3Group</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the Gupta-Sidki infinite 3-group constructed in <a href="chapBib.html#biBGS83">[GS83]</a> and generated by the automaton</p>
+
+<p class="pcenter">a=(1,1,1)(1,2,3), b=(a,a^{-1},b).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.GuptaSidki3Group</code></p>
+
+<p><a id="X87069A457D78965B" name="X87069A457D78965B"></a></p>
+
+<h5>5.3-12 GuptaFabrikowskiGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GuptaFabrikowskiGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the Gupta-Fabrykowski group of intermediate growth constructed in <a href="chapBib.html#biBFG85">[FG85]</a> and generated by the automaton</p>
+
+<p class="pcenter">a=(1,1,1)(1,2,3), b=(a,1,b).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.GuptaFabrikowskiGroup</code></p>
+
+<p><a id="X78E920B18720BC12" name="X78E920B18720BC12"></a></p>
+
+<h5>5.3-13 BartholdiGrigorchukGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; BartholdiGrigorchukGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the Bartholdi-Grigorchuk group studied in <a href="chapBib.html#biBBG02">[BG02]</a> and generated by the automaton</p>
+
+<p class="pcenter">a=(1,1,1)(1,2,3), b=(a,a,b).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.BartholdiGrigorchukGroup</code></p>
+
+<p><a id="X7FAA82C4840914D2" name="X7FAA82C4840914D2"></a></p>
+
+<h5>5.3-14 GrigorchukErschlerGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GrigorchukErschlerGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the group of subexponential growth studied by Erschler in <a href="chapBib.html#biBErs04">[Ers04]</a>. It grows faster than <span class="SimpleMath">exp(n^α)</span> for any <span class="SimpleMath">α&lt;1</span>. It belongs to the class of groups constructed by Grigorchuk in <a href="chapBib.html#biBGri84">[Gri84]</a> and corresponds to the sequence <span class="SimpleMath">01010101...</span>. It is generated by the automaton</p>
+
+<p class="pcenter">a=(1,1)(1,2), b=(a,b), c=(a,d), d=(1,c).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.GrigorchukErschlerGroup</code></p>
+
+<p><a id="X78C8F5A18462D3E2" name="X78C8F5A18462D3E2"></a></p>
+
+<h5>5.3-15 BartholdiNonunifExponGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; BartholdiNonunifExponGroup</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the group of nonuniformly exponential growth constructed by Bartholdi in <a href="chapBib.html#biBBar03">[Bar03]</a>. Similar examples were constructed earlier in <a href="chapBib.html#biBWil04">[Wil04]</a> by Wilson. It is generated by the automaton</p>
+
+<p class="pcenter">x=(1,1,1,1,1,1,1)(1,5)(3,7), y=(1,1,1,1,1,1,1)(2,3)(6,7), z=(1,1,1,1,1,1,1)(4,6)(5,7),</p>
+
+<p class="pcenter">x_1=(x_1,x,1,1,1,1,1), y_1=(y_1,y,1,1,1,1,1), z_1=(z_1,z,1,1,1,1,1).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.BartholdiNonunifExponGroup</code></p>
+
+<p><a id="X7EDE210879A4CC7D" name="X7EDE210879A4CC7D"></a></p>
+
+<h5>5.3-16 IMG_z2plusI</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IMG_z2plusI</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>The iterated monodromy group of the map <span class="SimpleMath">f(z)=z^2+i</span>. It has intermediate growth (see <a href="chapBib.html#biBBP06">[BP06]</a>) and was studied in <a href="chapBib.html#biBGSS07">[GS{Š}07]</a>.</p>
+
+<p class="pcenter">a=(1,1)(1,2), b=(a,c), c=(b,1).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.IMG_z2plusI</code></p>
+
+<p><a id="X7F96F08B7D45395A" name="X7F96F08B7D45395A"></a></p>
+
+<h5>5.3-17 Airplane</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Airplane</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Rabbit</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>These are iterated monodromy groups of certain quadratic polynomials studied in <a href="chapBib.html#biBBN06">[BN06]</a>. It was proved there that they are not isomorphic. The automata generating them are the following</p>
+
+<p class="pcenter">a=(b,1)(1,2), b=(c,1), c=(a,1);</p>
+
+<p class="pcenter">a=(b,1)(1,2), b=(1,c), c=(a,1).</p>
+
+<p>The groups are stored in the global variables <code class="code">AG_Groups.Airplane</code> and <code class="code">AG_Groups.Rabbit</code></p>
+
+<p><a id="X7AD05B958175F017" name="X7AD05B958175F017"></a></p>
+
+<h5>5.3-18 TwoStateSemigroupOfIntermediateGrowth</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; TwoStateSemigroupOfIntermediateGrowth</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the semigroup of intermediate growth studied in <a href="chapBib.html#biBBRS06">[BRS06]</a>. It is generated by the automaton</p>
+
+<p class="pcenter">f_0=(f_0,f_0)(1,2), f_1=(f_1,f_0)[2,2].</p>
+
+<p>The semigroup is stored in the global variable <code class="code">AG_Groups.TwoStateSemigroupOfIntermediateGrowth</code></p>
+
+<p><a id="X79D587257BEE1371" name="X79D587257BEE1371"></a></p>
+
+<h5>5.3-19 UniversalD_omega</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UniversalD_omega</code></td><td class="tdright">(&nbsp;global variable&nbsp;)</td></tr></table></div>
+<p>is the group constructed in <a href="chapBib.html#biBNek07">[Nek07]</a> as the universal group which covers an uncountable family of groups parameterized by infinite binary sequences. It is contracting with nucleus consisting of 35 elements. Its generating automaton is as follows (it acts on the 4-ary tree):</p>
+
+<p class="pcenter">a=(1,2)(3,4), b=(a,c,a,c), c=(b,1,1,b).</p>
+
+<p>The group is stored in the global variable <code class="code">AG_Groups.UniversalD_omega</code></p>
+
+<p> </p>
+
+
+<div class="chlinkprevnextbot">&nbsp;<a href="chap0.html">[Top of Book]</a>&nbsp;  <a href="chap0.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap4.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chapBib.html">[Next Chapter]</a>&nbsp;  </div>
+
+
+<div class="chlinkbot"><span class="chlink1">Goto Chapter: </span><a href="chap0.html">Top</a>  <a href="chap1.html">1</a>  <a href="chap2.html">2</a>  <a href="chap3.html">3</a>  <a href="chap4.html">4</a>  <a href="chap5.html">5</a>  <a href="chapBib.html">Bib</a>  <a href="chapInd.html">Ind</a>  </div>
+
+<hr />
+<p class="foot">generated by <a href="https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc">GAPDoc2HTML</a></p>
+</body>
+</html>

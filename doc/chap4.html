@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<title>GAP (AutomGrp) - Chapter 4: Noninitial automata</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="GAPDoc2HTML" />
+<link rel="stylesheet" type="text/css" href="manual.css" />
+<script src="manual.js" type="text/javascript"></script>
+<script type="text/javascript">overwriteStyle();</script>
+</head>
+<body class="chap4"  onload="jscontent()">
+
+
+<div class="chlinktop"><span class="chlink1">Goto Chapter: </span><a href="chap0.html">Top</a>  <a href="chap1.html">1</a>  <a href="chap2.html">2</a>  <a href="chap3.html">3</a>  <a href="chap4.html">4</a>  <a href="chap5.html">5</a>  <a href="chapBib.html">Bib</a>  <a href="chapInd.html">Ind</a>  </div>
+
+<div class="chlinkprevnexttop">&nbsp;<a href="chap0.html">[Top of Book]</a>&nbsp;  <a href="chap0.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap3.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap5.html">[Next Chapter]</a>&nbsp;  </div>
+
+<p id="mathjaxlink" class="pcenter"><a href="chap4_mj.html">[MathJax on]</a></p>
+<p><a id="X7BA81A6681FD2A7D" name="X7BA81A6681FD2A7D"></a></p>
+<div class="ChapSects"><a href="chap4.html#X7BA81A6681FD2A7D">4 <span class="Heading">Noninitial automata</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap4.html#X79EAA6A57DFBFBAE">4.1 <span class="Heading">Definition</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7EDF0B2D85CB087A">4.1-1 MealyAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7E9307057BBFDA29">4.1-2 IsMealyAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X847025BC7C184842">4.1-3 NumberOfStates</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X81BF395A851B4B82">4.1-4 SizeOfAlphabet</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X8024E81181035E0F">4.1-5 AutomatonList</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap4.html#X8508AEF8845565A1">4.2 <span class="Heading">Tools</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7E3402D6799D3C24">4.2-1 IsTrivial</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X83AEFB8184F4B023">4.2-2 IsInvertible</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X788EEBF87B551B00">4.2-3 MinimizationOfAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7FEA016A7D494DA7">4.2-4 MinimizationOfAutomatonTrack</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X79B902358687674F">4.2-5 IsOfPolynomialGrowth</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X80AD44E4837DBA59">4.2-6 IsBounded</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X835CDA7D81EBC402">4.2-7 PolynomialDegreeOfGrowth</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7DC2CD70830BEE60">4.2-8 AdjacencyMatrix</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X847A62A6806046C4">4.2-9 IsAcyclic</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X817F949E8355B71E">4.2-10 DualAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X803CCF4F8215C29B">4.2-11 InverseAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X80D2545D7D0990A2">4.2-12 IsBireversible</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7D5D480C782FCC0B">4.2-13 IsReversible</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X83C4CDC67A365DBC">4.2-14 IsIRAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7A90ADDC7A320BBA">4.2-15 MDReduction</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7899D8917D31D0E7">4.2-16 IsMDTrivial</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X8799B2DB78BD0647">4.2-17 IsMDReduced</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X7B00BD6C843CFA42">4.2-18 DisjointUnion</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X838F6E357948AA0A"><code>4.2-19 \*</code></a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X8123088586D102EE">4.2-20 SubautomatonWithStates</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X87A6738B859E5D9B">4.2-21 AutomatonNucleus</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap4.html#X8015F0668706A270">4.2-22 AreEquivalentAutomata</a></span>
+</div></div>
+</div>
+
+<h3>4 <span class="Heading">Noninitial automata</span></h3>
+
+<p>In this chapter we present the functionality applicable to noninitial automata.</p>
+
+<p><a id="X79EAA6A57DFBFBAE" name="X79EAA6A57DFBFBAE"></a></p>
+
+<h4>4.1 <span class="Heading">Definition</span></h4>
+
+<p><a id="X7EDF0B2D85CB087A" name="X7EDF0B2D85CB087A"></a></p>
+
+<h5>4.1-1 MealyAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MealyAutomaton</code>( <var class="Arg">table</var>[, <var class="Arg">names</var>[, <var class="Arg">alphabet</var>]] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MealyAutomaton</code>( <var class="Arg">string</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MealyAutomaton</code>( <var class="Arg">autom</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MealyAutomaton</code>( <var class="Arg">tree_hom_list</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MealyAutomaton</code>( <var class="Arg">list</var>, <var class="Arg">name_func</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MealyAutomaton</code>( <var class="Arg">list</var>, <var class="Arg">true</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Creates the Mealy automaton (see <a href="chap1.html#X78C542BE846C5241"><span class="RefLink">1.1</span></a>) defined by the argument <var class="Arg">table</var>, <var class="Arg">string</var> or <var class="Arg">autom</var>. Format of the argument <var class="Arg">table</var> is the following: it is a list of states, where each state is a list of positive integers which represent transition function at the given state and a permutation or transformation which represent the output function at this state. Format of the string <var class="Arg">string</var> is the same as in <code class="code">AutomatonGroup</code> (see <code class="func">AutomatonGroup</code> (<a href="chap2.html#X8607C28A86CECC68"><span class="RefLink">2.1-1</span></a>)). The third form of this operation takes a tree homomorphism <var class="Arg">autom</var> as its argument. It returns noninitial automaton constructed from the sections of <var class="Arg">autom</var>, whose first state corresponds to <var class="Arg">autom</var> itself. The fourth form creates a noninitial automaton constructed of the states of all tree homomorphisms from the <var class="Arg">tree_hom_list</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton([[1,2,(1,2)],[3,1,()],[3,3,(1,2)]], ["a","b","c"]);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(A);</span>
+a = (a, b)(1,2), b = (c, a), c = (c, c)(1,2)
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B:=MealyAutomaton([[1,2,Transformation([1,1])],[3,1,()],[3,3,(1,2)]],["a","b","c"]);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(B);</span>
+a = (a, b)[ 1, 1 ], b = (c, a), c = (c, c)[ 2, 1 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := MealyAutomaton("a=(a,b)(1,2), b=(b,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(D);</span>
+a = (a, b)(1,2), b = (b, a)
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := MealyAutomaton(u*v*u^-3);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(M);</span>
+a1 = (a2, a5), a2 = (a3, a4), a3 = (a4, a2)(1,2), a4 = (a4, a4), a5 = (a6, a3)
+(1,2), a6 = (a7, a4), a7 = (a6, a4)(1,2)
+</pre></div>
+
+<p>If <var class="Arg">list</var> consists of tree homomorphisms, it creates a noninitial automaton constructed of their states. If <var class="Arg">name_func</var> is a function then it is used to name the states of the newly constructed automaton. If it is <var class="Arg">true</var> then states of automata from the <var class="Arg">list</var> are used. If it <var class="Arg">false</var> then new states are named a_1, a_2, etc.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(b,a),b=(b,a)(1,2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MealyAutomaton([a*b]);; Display(last);</span>
+a1 = (a2, a4)(1,2), a2 = (a3, a1), a3 = (a3, a1)(1,2), a4 = (a2, a4)
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MealyAutomaton([a*b], true);; Display(last);</span>
+&lt;a*b&gt; = (&lt;b^2&gt;, &lt;a^2&gt;)(1,2), &lt;b^2&gt; = (&lt;b*a&gt;, &lt;a*b&gt;), &lt;b*a&gt; = (&lt;b*a&gt;, &lt;a*b&gt;)
+(1,2), &lt;a^2&gt; = (&lt;b^2&gt;, &lt;a^2&gt;)
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MealyAutomaton([a*b], String);; Display(last);</span>
+a*b = (b^2, a^2)(1,2), b^2 = (b*a, a*b), b*a = (b*a, a*b)
+(1,2), a^2 = (b^2, a^2)
+</pre></div>
+
+<p><a id="X7E9307057BBFDA29" name="X7E9307057BBFDA29"></a></p>
+
+<h5>4.1-2 IsMealyAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsMealyAutomaton</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;category&nbsp;)</td></tr></table></div>
+<p>A category of non-initial finite Mealy automata with the same input and output alphabet.</p>
+
+<p><a id="X847025BC7C184842" name="X847025BC7C184842"></a></p>
+
+<h5>4.1-3 NumberOfStates</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; NumberOfStates</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the number of states of the automaton <var class="Arg">A</var>.</p>
+
+<p><a id="X81BF395A851B4B82" name="X81BF395A851B4B82"></a></p>
+
+<h5>4.1-4 SizeOfAlphabet</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SizeOfAlphabet</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the number of letters in the alphabet the automaton <var class="Arg">A</var> acts on.</p>
+
+<p><a id="X8024E81181035E0F" name="X8024E81181035E0F"></a></p>
+
+<h5>4.1-5 AutomatonList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonList</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the list of <var class="Arg">A</var> acceptable by <code class="func">MealyAutomaton</code> (<a href="chap4.html#X7EDF0B2D85CB087A"><span class="RefLink">4.1-1</span></a>)</p>
+
+<p><a id="X8508AEF8845565A1" name="X8508AEF8845565A1"></a></p>
+
+<h4>4.2 <span class="Heading">Tools</span></h4>
+
+<p><a id="X7E3402D6799D3C24" name="X7E3402D6799D3C24"></a></p>
+
+<h5>4.2-1 IsTrivial</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsTrivial</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Computes whether the automaton <var class="Arg">A</var> is equivalent to the trivial automaton.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(c,c), b=(a,b), c=(b,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsTrivial(A);</span>
+true
+</pre></div>
+
+<p><a id="X83AEFB8184F4B023" name="X83AEFB8184F4B023"></a></p>
+
+<h5>4.2-2 IsInvertible</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsInvertible</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Is <code class="keyw">true</code> if <var class="Arg">A</var> is invertible and <code class="keyw">false</code> otherwise.</p>
+
+<p><a id="X788EEBF87B551B00" name="X788EEBF87B551B00"></a></p>
+
+<h5>4.2-3 MinimizationOfAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MinimizationOfAutomaton</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
+<p>Returns the automaton obtained from automaton <var class="Arg">A</var> by minimization. The implementation of this function was significantly optimized by Andrey Russev starting from Version 1.3.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("a=(1,a)(1,2), b=(1,a)(1,2), c=(a,b), d=(a,b)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := MinimizationOfAutomaton(B);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(C);</span>
+a = (1, a)(1,2), c = (a, a), 1 = (1, 1)
+</pre></div>
+
+<p><a id="X7FEA016A7D494DA7" name="X7FEA016A7D494DA7"></a></p>
+
+<h5>4.2-4 MinimizationOfAutomatonTrack</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MinimizationOfAutomatonTrack</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
+<p>Returns the list <code class="code">[A_new, new_via_old, old_via_new]</code>, where <code class="code">A_new</code> is an automaton obtained from automaton <var class="Arg">A</var> by minimization, <code class="code">new_via_old</code> describes how new states are expressed in terms of the old ones, and <code class="code">old_via_new</code> describes how old states are expressed in terms of the new ones. The implementation of this function was significantly optimized by Andrey Russev starting from Version 1.3.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("a=(1,a)(1,2), b=(1,a)(1,2), c=(a,b), d=(a,b)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B_min := MinimizationOfAutomatonTrack(B);</span>
+[ &lt;automaton&gt;, [ 1, 3, 5 ], [ 1, 1, 2, 2, 3 ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(B_min[1]);</span>
+a = (1, a)(1,2), c = (a, a), 1 = (1, 1)
+</pre></div>
+
+<p><a id="X79B902358687674F" name="X79B902358687674F"></a></p>
+
+<h5>4.2-5 IsOfPolynomialGrowth</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsOfPolynomialGrowth</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Determines whether the automaton <var class="Arg">A</var> has polynomial growth in terms of Sidki <a href="chapBib.html#biBSid00">[Sid00]</a>.</p>
+
+<p>See also <code class="func">IsBounded</code> (<a href="chap4.html#X80AD44E4837DBA59"><span class="RefLink">4.2-6</span></a>) and <code class="func">PolynomialDegreeOfGrowth</code> (<a href="chap4.html#X835CDA7D81EBC402"><span class="RefLink">4.2-7</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("a=(b,1)(1,2), b=(a,1)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOfPolynomialGrowth(B);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := MealyAutomaton("a=(a,b)(1,2), b=(b,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOfPolynomialGrowth(D);</span>
+false
+</pre></div>
+
+<p><a id="X80AD44E4837DBA59" name="X80AD44E4837DBA59"></a></p>
+
+<h5>4.2-6 IsBounded</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsBounded</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Determines whether the automaton <var class="Arg">A</var> is bounded in terms of Sidki <a href="chapBib.html#biBSid00">[Sid00]</a>.</p>
+
+<p>See also <code class="func">IsOfPolynomialGrowth</code> (<a href="chap4.html#X79B902358687674F"><span class="RefLink">4.2-5</span></a>) and <code class="func">PolynomialDegreeOfGrowth</code> (<a href="chap4.html#X835CDA7D81EBC402"><span class="RefLink">4.2-7</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("a=(b,1)(1,2), b=(a,1)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsBounded(B);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := MealyAutomaton("a=(a,b)(1,2), b=(b,c), c=(c,1)(1,2)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsBounded(C);</span>
+false
+</pre></div>
+
+<p><a id="X835CDA7D81EBC402" name="X835CDA7D81EBC402"></a></p>
+
+<h5>4.2-7 PolynomialDegreeOfGrowth</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; PolynomialDegreeOfGrowth</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>For an automaton <var class="Arg">A</var> of polynomial growth in terms of Sidki <a href="chapBib.html#biBSid00">[Sid00]</a> determines its degree of polynomial growth. This degree is 0 if and only if automaton is bounded. If the growth of automaton is exponential returns <code class="keyw">fail</code>.</p>
+
+<p>See also <code class="func">IsOfPolynomialGrowth</code> (<a href="chap4.html#X79B902358687674F"><span class="RefLink">4.2-5</span></a>) and <code class="func">IsBounded</code> (<a href="chap4.html#X80AD44E4837DBA59"><span class="RefLink">4.2-6</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("a=(b,1)(1,2), b=(a,1)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PolynomialDegreeOfGrowth(B);</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := MealyAutomaton("a=(a,b)(1,2), b=(b,c), c=(c,1)(1,2)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PolynomialDegreeOfGrowth(C);</span>
+2
+</pre></div>
+
+<p><a id="X7DC2CD70830BEE60" name="X7DC2CD70830BEE60"></a></p>
+
+<h5>4.2-8 AdjacencyMatrix</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AdjacencyMatrix</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the adjacency matrix of a Mealy automaton <var class="Arg">A</var>, in which the <span class="SimpleMath">ij</span>-th entry contains the number of arrows in the Moore diagram of <var class="Arg">A</var> from state <span class="SimpleMath">i</span> to state <span class="SimpleMath">j</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A:=MealyAutomaton("a=(a,a,b)(1,2,3),b=(a,c,b)(1,2),c=(a,a,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AdjacencyMatrix(A);</span>
+[ [ 2, 1, 0 ], [ 1, 1, 1 ], [ 3, 0, 0 ] ]
+</pre></div>
+
+<p><a id="X847A62A6806046C4" name="X847A62A6806046C4"></a></p>
+
+<h5>4.2-9 IsAcyclic</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsAcyclic</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Computes whether or not an automaton <var class="Arg">A</var> is acyclic in the sense of Sidki <a href="chapBib.html#biBSid00">[Sid00]</a>. I.e. returns <code class="keyw">true</code> if the Moore diagram of <var class="Arg">A</var> does not contain cycles with two or more states and <code class="keyw">false</code> otherwise.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(a,a,b)(1,2,3),b=(c,c,b)(1,2),c=(d,c,1),d=(d,1,d)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsAcyclic(A);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(a,a,b)(1,2,3),b=(c,c,d)(1,2),c=(d,c,1),d=(b,1,d)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsAcyclic(A);</span>
+false
+</pre></div>
+
+<p><a id="X817F949E8355B71E" name="X817F949E8355B71E"></a></p>
+
+<h5>4.2-10 DualAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DualAutomaton</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the automaton dual of <var class="Arg">A</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(b,a)(1,2), b=(b,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := DualAutomaton(A);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(D);</span>
+d1 = (d2, d1)[ 2, 2 ], d2 = (d1, d2)[ 1, 1 ]
+</pre></div>
+
+<p><a id="X803CCF4F8215C29B" name="X803CCF4F8215C29B"></a></p>
+
+<h5>4.2-11 InverseAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; InverseAutomaton</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the automaton inverse to <var class="Arg">A</var> if <var class="Arg">A</var> is invertible.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(b,a)(1,2), b=(b,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := InverseAutomaton(A);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(B);</span>
+a1 = (a1, a2)(1,2), a2 = (a2, a1)
+</pre></div>
+
+<p><a id="X80D2545D7D0990A2" name="X80D2545D7D0990A2"></a></p>
+
+<h5>4.2-12 IsBireversible</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsBireversible</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Computes whether or not the automaton <var class="Arg">A</var> is bireversible, i.e. <var class="Arg">A</var>, the dual of <var class="Arg">A</var> and the dual of the inverse of <var class="Arg">A</var> are invertible. The example below shows that the Bellaterra automaton is bireversible.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Bellaterra := MealyAutomaton("a=(c,c)(1,2), b=(a,b), c=(b,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsBireversible(Bellaterra);</span>
+true
+</pre></div>
+
+<p><a id="X7D5D480C782FCC0B" name="X7D5D480C782FCC0B"></a></p>
+
+<h5>4.2-13 IsReversible</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsReversible</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Computes whether or not the automaton <var class="Arg">A</var> is reversible, i.e. the dual of <var class="Arg">A</var> is invertible.</p>
+
+<p><a id="X83C4CDC67A365DBC" name="X83C4CDC67A365DBC"></a></p>
+
+<h5>4.2-14 IsIRAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsIRAutomaton</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Computes whether or not the automaton <var class="Arg">A</var> is an IR-automaton, i.e. <var class="Arg">A</var> and its dual are invertible. The example below shows that the automaton generating lamplighter group is an IR-automaton.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := MealyAutomaton("a=(b,a)(1,2), b=(a,b)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsIRAutomaton(L);</span>
+true
+</pre></div>
+
+<p>The next three commands deal with the, so-called, MD-reduction procedure developed in <a href="chapBib.html#biBAKL">[AKL+12]</a>. Particularly, according to <a href="chapBib.html#biBKLI">[Kli13]</a>, a 2-letter or 2-state invertible reversible automaton generates a finite group if and only if the MD-reduction procedure terminates with the trivial automaton. In this case an automaton is called MD-trivial.</p>
+
+<p><a id="X7A90ADDC7A320BBA" name="X7A90ADDC7A320BBA"></a></p>
+
+<h5>4.2-15 MDReduction</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MDReduction</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Performs the process of MD-reduction of automaton <var class="Arg">A</var> (alternating applications of minimization and dualization procedures) until a pair of minimal automata dual to each other is reached. Returns this pair. The main point of this procedure is in the fact that the (semi)group generated by the original automaton is finite if and only each of the (semi)groups generated by the output automata is finite.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A:=MealyAutomaton("a=(d,d,d,d)(1,2)(3,4),b=(b,b,b,b)(1,4)(2,3),\\</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">                      c=(a,c,a,c),          d=(c,a,c,a)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">NumberOfStates(MinimizationOfAutomaton(A));</span>
+4
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MDR:=MDReduction(A);</span>
+[ &lt;automaton&gt;, &lt;automaton&gt; ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(MDR[1]);</span>
+d1 = (d2, d2, d1, d1)(1,4,3), d2 = (d1, d1, d2, d2)(1,4)
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(MDR[2]);</span>
+d1 = (d4, d4)(1,2), d2 = (d2, d2)(1,2), d3 = (d1, d3), d4 = (d3, d1)
+</pre></div>
+
+<p><a id="X7899D8917D31D0E7" name="X7899D8917D31D0E7"></a></p>
+
+<h5>4.2-16 IsMDTrivial</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsMDTrivial</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Returns <code class="keyw">true</code> if <var class="Arg">A</var> is MD-trivial (i.e. if MD-reduction procedure returns the trivial automaton) and <code class="keyw">false</code> otherwise.</p>
+
+<p><a id="X8799B2DB78BD0647" name="X8799B2DB78BD0647"></a></p>
+
+<h5>4.2-17 IsMDReduced</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsMDReduced</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Returns <code class="keyw">true</code> if <var class="Arg">A</var> is MD-reduced and <code class="keyw">false</code> otherwise.</p>
+
+<p><a id="X7B00BD6C843CFA42" name="X7B00BD6C843CFA42"></a></p>
+
+<h5>4.2-18 DisjointUnion</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DisjointUnion</code>( <var class="Arg">A</var>, <var class="Arg">B</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Constructs the disjoint union of automata <var class="Arg">A</var> and <var class="Arg">B</var></p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(a,b)(1,2), b=(a,b)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("c=(d,c), d=(c,e)(1,2), e=(e,d)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(DisjointUnion(A, B));</span>
+a1 = (a1, a2)(1,2), a2 = (a1, a2), a3 = (a4, a3), a4 = (a3, a5)
+(1,2), a5 = (a5, a4)
+</pre></div>
+
+<p><a id="X838F6E357948AA0A" name="X838F6E357948AA0A"></a></p>
+
+<h5><code>4.2-19 \*</code></h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; \*</code>( <var class="Arg">A</var>, <var class="Arg">B</var> )</td><td class="tdright">(&nbsp;method&nbsp;)</td></tr></table></div>
+<p>Constructs the product of 2 noninitial automata <var class="Arg">A</var> and <var class="Arg">B</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(a,b)(1,2), b=(a,b)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("c=(d,c), d=(c,e)(1,2), e=(e,d)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(A*B);</span>
+a1 = (a1, a5)(1,2), a2 = (a3, a4), a3 = (a2, a6)
+(1,2), a4 = (a2, a4), a5 = (a1, a6)(1,2), a6 = (a3, a5)
+</pre></div>
+
+<p><a id="X8123088586D102EE" name="X8123088586D102EE"></a></p>
+
+<h5>4.2-20 SubautomatonWithStates</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SubautomatonWithStates</code>( <var class="Arg">A</var>, <var class="Arg">states</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the minimal subautomaton of the automaton <var class="Arg">A</var> containing states <var class="Arg">states</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(e,d)(1,2),b=(c,c),c=(b,c)(1,2),d=(a,e)(1,2),e=(e,d)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(SubautomatonWithStates(A, [1, 4]));</span>
+a = (e, d)(1,2), d = (a, e)(1,2), e = (e, d)
+</pre></div>
+
+<p><a id="X87A6738B859E5D9B" name="X87A6738B859E5D9B"></a></p>
+
+<h5>4.2-21 AutomatonNucleus</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonNucleus</code>( <var class="Arg">A</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the nucleus of the automaton <var class="Arg">A</var>, i.e. the minimal subautomaton containing all cycles in <var class="Arg">A</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(b,c)(1,2),b=(d,d),c=(d,b)(1,2),d=(d,b)(1,2),e=(a,d)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(AutomatonNucleus(A));</span>
+b = (d, d), d = (d, b)(1,2)
+</pre></div>
+
+<p><a id="X8015F0668706A270" name="X8015F0668706A270"></a></p>
+
+<h5>4.2-22 AreEquivalentAutomata</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AreEquivalentAutomata</code>( <var class="Arg">A</var>, <var class="Arg">B</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns <code class="keyw">true</code> if for every state <code class="code">s</code> of the automaton <var class="Arg">A</var> there is a state of the automaton <var class="Arg">B</var> equivalent to <code class="code">s</code> and vice versa.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(b,a)(1,2), b=(a,c), c=(b,c)(1,2)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B := MealyAutomaton("b=(a,c), c=(b,c)(1,2), a=(b,a)(1,2), d=(b,c)(1,2)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AreEquivalentAutomata(A, B);</span>
+true
+</pre></div>
+
+
+<div class="chlinkprevnextbot">&nbsp;<a href="chap0.html">[Top of Book]</a>&nbsp;  <a href="chap0.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap3.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap5.html">[Next Chapter]</a>&nbsp;  </div>
+
+
+<div class="chlinkbot"><span class="chlink1">Goto Chapter: </span><a href="chap0.html">Top</a>  <a href="chap1.html">1</a>  <a href="chap2.html">2</a>  <a href="chap3.html">3</a>  <a href="chap4.html">4</a>  <a href="chap5.html">5</a>  <a href="chapBib.html">Bib</a>  <a href="chapInd.html">Ind</a>  </div>
+
+<hr />
+<p class="foot">generated by <a href="https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc">GAPDoc2HTML</a></p>
+</body>
+</html>

@@ -1,0 +1,1504 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<script type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<title>GAP (AutomGrp) - Chapter 2: Properties and operations with groups and semigroups</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="GAPDoc2HTML" />
+<link rel="stylesheet" type="text/css" href="manual.css" />
+<script src="manual.js" type="text/javascript"></script>
+<script type="text/javascript">overwriteStyle();</script>
+</head>
+<body class="chap2"  onload="jscontent()">
+
+
+<div class="chlinktop"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chap5_mj.html">5</a>  <a href="chapBib_mj.html">Bib</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<div class="chlinkprevnexttop">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap1_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap3_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+<p id="mathjaxlink" class="pcenter"><a href="chap2.html">[MathJax off]</a></p>
+<p><a id="X833058338275F0BA" name="X833058338275F0BA"></a></p>
+<div class="ChapSects"><a href="chap2_mj.html#X833058338275F0BA">2 <span class="Heading">Properties and operations with groups and semigroups</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2_mj.html#X820218F179CE7895">2.1 <span class="Heading">Creation of groups and semigroups</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X8607C28A86CECC68">2.1-1 AutomatonGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X783E4F2682FA575A">2.1-2 AutomatonSemigroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X802078D97C8D7E50">2.1-3 SelfSimilarGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83161EDD791B84D5">2.1-4 SelfSimilarSemigroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X87AD9A6280A08ABF">2.1-5 IsTreeAutomorphismGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X84D252F57E4D21E4">2.1-6 IsAutomGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X864BCEA2879F860E">2.1-7 IsAutomatonGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X801D5103844BF0D1">2.1-8 IsSelfSimGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7B6015A081AF3C56">2.1-9 IsSelfSimilarGroup</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2_mj.html#X7E8F1A507C9DFCF9">2.2 <span class="Heading">Basic properties of groups and semigroups</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X802F47027C9C2AE9">2.2-1 TopDegreeOfTree</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X78EF542B82388323">2.2-2 DegreeOfTree</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X850487CC7E31390B">2.2-3 IsFractal</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7F5FFC78853E562E">2.2-4 IsFractalByWords</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7923152379538345">2.2-5 IsSphericallyTransitive</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7A1185627D1922F4">2.2-6 ContainsSphericallyTransitiveElement</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83F3BB7B81802CE0">2.2-7 IsTransitiveOnLevel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7F8E17D57C16EB88">2.2-8 IsSelfSimilar</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7EAB4B5B843C0EC5">2.2-9 IsContracting</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X782D592B7C5EC722">2.2-10 IsNoncontracting</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7912B6D283DD04B8">2.2-11 IsGeneratedByAutomatonOfPolynomialGrowth</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X86C9333E840E48AD">2.2-12 IsGeneratedByBoundedAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X84D01EEA7EE6C851">2.2-13 PolynomialDegreeOfGrowthOfUnderlyingAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X838788A4847055F3">2.2-14 IsOfSubexponentialGrowth</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X8458E19C7F48F9BF">2.2-15 IsAmenable</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83D640187E8CABB7">2.2-16 UnderlyingAutomaton</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7DB8091879F49497">2.2-17 AutomatonList</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X78C9F8F27F389B78">2.2-18 RecurList</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2_mj.html#X84AEA03381F2C86D">2.3 <span class="Heading">Operations with groups and semigroups</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X855F20E78552929F">2.3-1 PermGroupOnLevel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7C82D6C886101D6C">2.3-2 TransformationSemigroupOnLevel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X81BB25667B7DB99A">2.3-3 StabilizerOfLevel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7EAD7F237D501B76">2.3-4 StabilizerOfFirstLevel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7FCA56698668367C">2.3-5 StabilizerOfVertex</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X84E6CC337FC3E89D">2.3-6 FixesLevel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X87EF84CC871CEA75">2.3-7 FixesVertex</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X8769E8DA80BC96C1">2.3-8 Projection</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7B2D4C06871A9139">2.3-9 ProjStab</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83295657854288C6">2.3-10 FindGroupRelations</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7D7802FA7B42A437">2.3-11 FindSemigroupRelations</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83ADF8287ED0668E">2.3-12 Iterator</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83417E4C870EE40A">2.3-13 FindElement</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7DB0A7897B5BB4C2">2.3-14 FindElementOfInfiniteOrder</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X845E2BC980A7EA26">2.3-15 SphericallyTransitiveElement</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X79CEBED77A3809DA">2.3-16 Growth</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X78D70F6887676BD5">2.3-17 ListOfElements</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X812672F987AE878D">2.3-18 FindNucleus</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7C37D08E81209C1B">2.3-19 LevelOfFaithfulAction</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X80B7B1C783AA1567">2.3-20 IsomorphismPermGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X79730D657AB219DB">2.3-21 Random</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7D3FB5A58023007F">2.3-22 MarkovOperator</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X816AA6157C3968F9">2.3-23 MihailovaSystem</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7B671D45859C1836">2.3-24 AbelImage</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X8286D0BD8774B57D">2.3-25 DiagonalPower</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X831ACA907E452ABE">2.3-26 MultAutomAlphabet</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7B6568EC7BC4AC22">2.3-27 UnderlyingAutomFamily</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2_mj.html#X850BFE49852E999B">2.4 <span class="Heading">Self-similar groups and semigroups defined by the wreath recursion</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7B7C74BF8090EB9D">2.4-1 IsFiniteState</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X8433EB1C8376F012">2.4-2 IsomorphicAutomGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X81DF62AD7C96E338">2.4-3 IsomorphicAutomSemigroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7878E4F67C06CD5F">2.4-4 UnderlyingAutomatonGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X852BFEDF7A320ACE">2.4-5 UnderlyingAutomatonSemigroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X78A08B4B82D9D83D">2.4-6 MonomorphismToAutomatonGroup</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83ECDFC17D3DBF8F">2.4-7 MonomorphismToAutomatonSemigroup</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2_mj.html#X7F32275A86A81F9E">2.5 <span class="Heading">Contracting groups</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X86733C487FAF65DE">2.5-1 GroupNucleus</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7F9E9654874F1EAB">2.5-2 GeneratingSetWithNucleus</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X8407B288836BA0B1">2.5-3 GeneratingSetWithNucleusAutom</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7CEA344E7A1F1611">2.5-4 ContractingLevel</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7A26007B7BF4B3A4">2.5-5 ContractingTable</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X790776577E9DDAFD">2.5-6 UseContraction</a></span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap2_mj.html#X7CA8FCFD81AA1890">2.6 <span class="Heading">Rewriting Systems</span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X7A36F7B887662AB3">2.6-1 AG_UseRewritingSystem</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X86AC49B87A55D035">2.6-2 AG_AddRelators</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X813CEBC484D01A56">2.6-3 AG_UpdateRewritingSystem</a></span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap2_mj.html#X83F4BA3E8617790F">2.6-4 AG_RewritingSystemRules</a></span>
+</div></div>
+</div>
+
+<h3>2 <span class="Heading">Properties and operations with groups and semigroups</span></h3>
+
+<p>In this chapter we present the functionality applicable to groups and semigroups.</p>
+
+<p><a id="X820218F179CE7895" name="X820218F179CE7895"></a></p>
+
+<h4>2.1 <span class="Heading">Creation of groups and semigroups</span></h4>
+
+<p><a id="X8607C28A86CECC68" name="X8607C28A86CECC68"></a></p>
+
+<h5>2.1-1 AutomatonGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonGroup</code>( <var class="Arg">string</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonGroup</code>( <var class="Arg">list</var>[, <var class="Arg">names</var>, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonGroup</code>( <var class="Arg">automaton</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Creates the self-similar group generated by the finite automaton, described by <var class="Arg">string</var> or <var class="Arg">list</var>, or by the argument <var class="Arg">automaton</var>.</p>
+
+<p>The argument <var class="Arg">string</var> is a conventional notation of the form <code class="code">name1=(name11,name12,...,name1d)perm1, name2=...</code> where each <code class="code">name*</code> is a name of a state or <code class="code">1</code>, and each <code class="code">perm*</code> is a permutation written in <strong class="pkg">GAP</strong> notation. Trivial permutations may be omitted. This function ignores whitespace, and states may be separated by commas or semicolons.</p>
+
+<p>The argument <var class="Arg">list</var> is a list consisting of <span class="SimpleMath">\(n\)</span> entries corresponding to <span class="SimpleMath">\(n\)</span> states of an automaton. Each entry is of the form <span class="SimpleMath">\([a_1,...,a_d,p]\)</span>, where <span class="SimpleMath">\(d \geq 2\)</span> is the size of the alphabet the group acts on, <span class="SimpleMath">\(a_i\)</span> are <code class="code">IsInt</code> in <span class="SimpleMath">\(\{1,\ldots,n\}\)</span> and represent the sections of the corresponding state at all vertices of the first level of the tree; and <span class="SimpleMath">\(p\)</span> from <code class="code">SymmetricGroup(<var class="Arg">d</var>)</code> describes the action of the corresponding state on the alphabet.</p>
+
+<p>The optional argument <var class="Arg">names</var> must be a list of names of generators of the group, corresponding to the states of the automaton. These names are used to display elements of the resulting group.</p>
+
+<p>If the optional argument <var class="Arg">bind_vars</var> is <code class="keyw">false</code> the names of generators of the group are not assigned to the global variables. The default value is <code class="keyw">true</code>. One can use <code class="code">AssignGeneratorVariables</code> function to assign these names later, if they were not assigned when the group was created.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AutomatonGroup("a=(a,b), b=(a, b)(1,2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AutomatonGroup("a=(b,a,1)(2,3), b=(1,a,b)(1,2,3)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("a=(b,1)(1,2), b=(a,1)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup(A);</span>
+&lt; a, b &gt;
+</pre></div>
+
+<p>In the second form of this operation the definition of the first group looks like</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AutomatonGroup([ [ 1, 2, ()], [ 1, 2, (1,2) ] ], [ "a", "b" ]);</span>
+&lt; a, b &gt;
+</pre></div>
+
+<p><a id="X783E4F2682FA575A" name="X783E4F2682FA575A"></a></p>
+
+<h5>2.1-2 AutomatonSemigroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonSemigroup</code>( <var class="Arg">string</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonSemigroup</code>( <var class="Arg">list</var>[, <var class="Arg">names</var>, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonSemigroup</code>( <var class="Arg">automaton</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Creates the semigroup generated by the finite automaton, described by <var class="Arg">string</var> or <var class="Arg">list</var>, or by the argument <var class="Arg">automaton</var>.</p>
+
+<p>The argument <var class="Arg">string</var> is a conventional notation of the form <code class="code">name1=(name11,name12,...,name1d)trans1, name2=...</code> where each <code class="code">name*</code> is a name of a state or <code class="code">1</code>, and each <code class="code">trans*</code> is either a permutation written in <strong class="pkg">GAP</strong> notation, or a list defining a transformation of the alphabet via <code class="code">Transformation(trans*)</code>. Trivial permutations may be omitted. This function ignores whitespace, and states may be separated by commas or semicolons.</p>
+
+<p>The argument <var class="Arg">list</var> is a list consisting of <span class="SimpleMath">\(n\)</span> entries corresponding to <span class="SimpleMath">\(n\)</span> states of the automaton. Each entry is of the form <span class="SimpleMath">\([a_1,...,a_d,p]\)</span>, where <span class="SimpleMath">\(d \geq 2\)</span> is the size of the alphabet the group acts on, <span class="SimpleMath">\(a_i\)</span> are <code class="code">IsInt</code> in <span class="SimpleMath">\(\{1,\ldots,n\}\)</span> and represent the sections of the corresponding state at all vertices of the first level of the tree; and <span class="SimpleMath">\(p\)</span> is a transformation of the alphabet describing the action of the corresponding state on the alphabet.</p>
+
+<p>The optional arguments <var class="Arg">names</var> and <var class="Arg">bind_vars</var> have the same meaning as in <code class="func">AutomatonGroup</code> (<a href="chap2_mj.html#X8607C28A86CECC68"><span class="RefLink">2.1-1</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AutomatonSemigroup("a=(a, b)[2,2], b=(a,b)(1,2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AutomatonSemigroup("a=(b,a,1)[1,1,3], b=(1,a,b)(1,2,3)");</span>
+&lt; 1, a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("f0=(f0,f0)(1,2), f1=(f1,f0)[2,2]");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonSemigroup(A);</span>
+&lt; f0, f1 &gt;
+</pre></div>
+
+<p>In the second form of this operation the definition of the second semigroup looks like</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AutomatonSemigroup([ [1,2,Transformation([2,2])], [ 1,2,(1,2)] ], ["a","b"]);</span>
+&lt; a, b &gt;
+</pre></div>
+
+<p><a id="X802078D97C8D7E50" name="X802078D97C8D7E50"></a></p>
+
+<h5>2.1-3 SelfSimilarGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SelfSimilarGroup</code>( <var class="Arg">string</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SelfSimilarGroup</code>( <var class="Arg">list</var>[, <var class="Arg">names</var>, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SelfSimilarGroup</code>( <var class="Arg">automaton</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Creates the self-similar group generated by the wreath recursion, described by <var class="Arg">string</var> or <var class="Arg">list</var>, or given by the argument <var class="Arg">automaton</var>.</p>
+
+<p>The argument <var class="Arg">string</var> is a conventional notation of the form <code class="code">name1=(word11,word12,...,word1d)perm1, name2=...</code> where each <code class="code">name*</code> is a name of a state, <code class="code">word*</code> is an associative word over the alphabet consisting of all <code class="code">name*</code>, and each <code class="code">perm*</code> is a permutation written in <strong class="pkg">GAP</strong> notation. Trivial permutations may be omitted. This function ignores whitespace, and states may be separated by commas or semicolons.</p>
+
+<p>The argument <var class="Arg">list</var> is a list consisting of <span class="SimpleMath">\(n\)</span> entries corresponding to <span class="SimpleMath">\(n\)</span> generators of the group. Each entry is of the form <span class="SimpleMath">\([a_1,...,a_d,p]\)</span>, where <span class="SimpleMath">\(d \geq 2\)</span> is the size of the alphabet the group acts on, <span class="SimpleMath">\(a_i\)</span> are lists acceptable by <code class="code">AssocWordByLetterRep</code> (e.g. if the names of generators are <code class="code">x</code>, <code class="code">y</code> and <code class="code">z</code>, then <code class="code">[1, 1, -2, -2, 1, 3]</code> will produce <code class="code">x^2*y^-2*x*z</code>) representing the sections of the corresponding generator at all vertices of the first level of the tree; and <span class="SimpleMath">\(p\)</span> from <code class="code">SymmetricGroup(<var class="Arg">d</var>)</code> describes the action of the corresponding generator on the alphabet.</p>
+
+<p>The optional argument <var class="Arg">names</var> must be a list of names of generators of the group. These names are used to display the elements of the resulting group.</p>
+
+<p>If the optional argument <var class="Arg">bind_vars</var> is <code class="keyw">false</code> the names of generators of the group are not assigned to the global variables. The default value is <code class="keyw">true</code>. One can use <code class="code">AssignGeneratorVariables</code> function to assign these names later, if they were not assigned when the group was created.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarGroup("a=(a*b, b^-1), b=(1, b^2*a)(1,2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarGroup("a=(b,a,a^-1)(2,3), b=(1,a*b,b)(1,2,3)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("f0=(f0,f0)(1,2),f1=(f1,f0)");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarGroup(A);</span>
+&lt; f0, f1 &gt;
+</pre></div>
+
+<p>In the second form of this operation the definition of the first group looks like</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarGroup([[ [1,2], [-2], ()], [ [], [2,2,1], (1,2) ]], ["a","b"]);</span>
+&lt; a, b &gt;
+</pre></div>
+
+<p><a id="X83161EDD791B84D5" name="X83161EDD791B84D5"></a></p>
+
+<h5>2.1-4 SelfSimilarSemigroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SelfSimilarSemigroup</code>( <var class="Arg">string</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SelfSimilarSemigroup</code>( <var class="Arg">list</var>[, <var class="Arg">names</var>, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SelfSimilarSemigroup</code>( <var class="Arg">automaton</var>[, <var class="Arg">bind_vars</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Creates the semigroup generated by the wreath recursion, described by <var class="Arg">string</var> or <var class="Arg">list</var>, or given by the argument <var class="Arg">automaton</var>. Note, that on the contrary to <code class="func">AutomatonSemigroup</code> (<a href="chap2_mj.html#X783E4F2682FA575A"><span class="RefLink">2.1-2</span></a>) in some cases the defined semigroup may not be self-similar, since the sections of generators may include inverses of generators or trivial homomorphisms, not included in the semigroup generated by the generators. If one needs to have self-similarity it is always possible to include the necessary sections in the generating set.</p>
+
+<p>The argument <var class="Arg">string</var> is a conventional notation of the form <code class="code">name1=(word11,word12,...,word1d)trans1, name2=...</code> where each <code class="code">name*</code> is a name of a state, <code class="code">word*</code> is an associative word over the alphabet consisting of all <code class="code">name*</code>, and each <code class="code">trans*</code> is either a permutation written in <strong class="pkg">GAP</strong> notation, or a list defining a transformation of the alphabet via <code class="code">Transformation(trans*)</code>. Trivial permutations may be omitted. This function ignores whitespace, and states may be separated by commas or semicolons.</p>
+
+<p>The argument <var class="Arg">list</var> is a list consisting of <span class="SimpleMath">\(n\)</span> entries corresponding to <span class="SimpleMath">\(n\)</span> generators of the semigroup. Each entry is of the form <span class="SimpleMath">\([a_1,...,a_d,p]\)</span>, where <span class="SimpleMath">\(d \geq 2\)</span> is the size of the alphabet the semigroup acts on, <span class="SimpleMath">\(a_i\)</span> are lists acceptable by <code class="code">AssocWordByLetterRep</code> (e.g. if the names of generators are <code class="code">x</code>, <code class="code">y</code> and <code class="code">z</code>, then <code class="code">[1, 1, 2, 3]</code> will produce <code class="code">x^2*y*z</code>) representing the sections of the corresponding generator at all vertices of the first level of the tree; and <span class="SimpleMath">\(p\)</span> is a transformation of the alphabet describing the action of the corresponding generator.</p>
+
+<p>The optional arguments <var class="Arg">names</var> and <var class="Arg">bind_vars</var> have the same meaning as in <code class="func">SelfSimilarGroup</code> (<a href="chap2_mj.html#X802078D97C8D7E50"><span class="RefLink">2.1-3</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarSemigroup("a=(a*b,b)[1,1], b=(a,b^2*a)(1,2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarSemigroup("a=(b,a,a^3)(2,3), b=(1,a*b,b^-1)(1,2,3)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := MealyAutomaton("f0=(f0,f0)(1,2), f1=(f1,f0)[2,2]");</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarSemigroup(A);</span>
+&lt; f0, f1 &gt;
+</pre></div>
+
+<p>In the second form of this operation the definition of the first semigroup looks like</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SelfSimilarSemigroup([[[1,2], [2], ()], [[1], [2,2,1], (1,2)]],["a","b"]);</span>
+&lt; a, b &gt;
+</pre></div>
+
+<p><a id="X87AD9A6280A08ABF" name="X87AD9A6280A08ABF"></a></p>
+
+<h5>2.1-5 IsTreeAutomorphismGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsTreeAutomorphismGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;category&nbsp;)</td></tr></table></div>
+<p>The category of groups of tree automorphisms.</p>
+
+<p><a id="X84D252F57E4D21E4" name="X84D252F57E4D21E4"></a></p>
+
+<h5>2.1-6 IsAutomGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsAutomGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;category&nbsp;)</td></tr></table></div>
+<p>The category of groups generated by finite invertible initial automata (elements from category <code class="code">IsAutom</code>).</p>
+
+<p><a id="X864BCEA2879F860E" name="X864BCEA2879F860E"></a></p>
+
+<h5>2.1-7 IsAutomatonGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsAutomatonGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>is <code class="keyw">true</code> if <var class="Arg">G</var> is created using the command <code class="func">AutomatonGroup</code> (<a href="chap2_mj.html#X8607C28A86CECC68"><span class="RefLink">2.1-1</span></a>) or if the generators of <var class="Arg">G</var> coincide with the generators of the corresponding family, and <code class="keyw">false</code> otherwise. To test whether <var class="Arg">G</var> is self-similar use <code class="func">IsSelfSimilar</code> (<a href="chap2_mj.html#X7F8E17D57C16EB88"><span class="RefLink">2.2-8</span></a>) command.</p>
+
+<p><a id="X801D5103844BF0D1" name="X801D5103844BF0D1"></a></p>
+
+<h5>2.1-8 IsSelfSimGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsSelfSimGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;category&nbsp;)</td></tr></table></div>
+<p>The category of groups whose generators are defined using wreath recursion (elements from category <code class="code">IsSelfSim</code>). These groups need not be self-similar.</p>
+
+<p><a id="X7B6015A081AF3C56" name="X7B6015A081AF3C56"></a></p>
+
+<h5>2.1-9 IsSelfSimilarGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsSelfSimilarGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>is <code class="keyw">true</code> if <var class="Arg">G</var> is created using the command <code class="func">SelfSimilarGroup</code> (<a href="chap2_mj.html#X802078D97C8D7E50"><span class="RefLink">2.1-3</span></a>) or if the generators of <var class="Arg">G</var> coincide with the generators of the corresponding family, and <code class="keyw">false</code> otherwise. To test whether <var class="Arg">G</var> is self-similar use <code class="func">IsSelfSimilar</code> (<a href="chap2_mj.html#X7F8E17D57C16EB88"><span class="RefLink">2.2-8</span></a>) command.</p>
+
+<p><a id="X7E8F1A507C9DFCF9" name="X7E8F1A507C9DFCF9"></a></p>
+
+<h4>2.2 <span class="Heading">Basic properties of groups and semigroups</span></h4>
+
+<p><a id="X802F47027C9C2AE9" name="X802F47027C9C2AE9"></a></p>
+
+<h5>2.2-1 TopDegreeOfTree</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; TopDegreeOfTree</code>( <var class="Arg">obj</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the degree of the tree on the first level, i.e. the number of vertices adjacent to the root vertex.</p>
+
+<p><a id="X78EF542B82388323" name="X78EF542B82388323"></a></p>
+
+<h5>2.2-2 DegreeOfTree</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DegreeOfTree</code>( <var class="Arg">obj</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>This is a synonym for TopDegreeOfTree (<code class="func">TopDegreeOfTree</code> (<a href="chap2_mj.html#X802F47027C9C2AE9"><span class="RefLink">2.2-1</span></a>)) for the case of a regular tree. It is an error to call this method for an object which acts on a non-regular tree.</p>
+
+<p><a id="X850487CC7E31390B" name="X850487CC7E31390B"></a></p>
+
+<h5>2.2-3 IsFractal</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsFractal</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Returns whether the group <var class="Arg">G</var> is fractal (also called as <var class="Arg">self-replicating</var>). In other words, if <var class="Arg">G</var> acts transitively on the first level and for any vertex <span class="SimpleMath">\(v\)</span> of the tree the projection of the stabilizer of <span class="SimpleMath">\(v\)</span> in <var class="Arg">G</var> on this vertex coincides with the whole group <var class="Arg">G</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsFractal(Grigorchuk_Group);</span>
+true
+</pre></div>
+
+<p><a id="X7F5FFC78853E562E" name="X7F5FFC78853E562E"></a></p>
+
+<h5>2.2-4 IsFractalByWords</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsFractalByWords</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Computes the generators of stabilizers of vertices of the first level and their projections on these vertices. Returns <code class="keyw">true</code> if the preimages of these projections in the free group under the canonical epimorphism generate the whole free group for each stabilizer, and <var class="Arg">G</var> acts transitively on the first level. This is a sufficient but not necessary condition for <var class="Arg">G</var> to be fractal. See also <code class="func">IsFractal</code> (<a href="chap2_mj.html#X850487CC7E31390B"><span class="RefLink">2.2-3</span></a>).</p>
+
+<p><a id="X7923152379538345" name="X7923152379538345"></a></p>
+
+<h5>2.2-5 IsSphericallyTransitive</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsSphericallyTransitive</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Returns whether the group <var class="Arg">G</var> is spherically transitive (see <a href="chap1_mj.html#X78C542BE846C5241"><span class="RefLink">1.1</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsSphericallyTransitive(Grigorchuk_Group);</span>
+true
+</pre></div>
+
+<p><a id="X7A1185627D1922F4" name="X7A1185627D1922F4"></a></p>
+
+<h5>2.2-6 ContainsSphericallyTransitiveElement</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ContainsSphericallyTransitiveElement</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>For a self-similar group <var class="Arg">G</var> acting on a binary tree returns <code class="keyw">true</code> if <var class="Arg">G</var> contains an element acting spherically transitively on the levels of the tree and <code class="keyw">false</code> otherwise. See also <code class="func">SphericallyTransitiveElement</code> (<a href="chap2_mj.html#X845E2BC980A7EA26"><span class="RefLink">2.3-15</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ContainsSphericallyTransitiveElement(Basilica);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SelfSimilarGroup("a=(a^-1*b^-1,1)(1,2), b=(b^-1,a*b)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ContainsSphericallyTransitiveElement(G);</span>
+false
+</pre></div>
+
+<p><a id="X83F3BB7B81802CE0" name="X83F3BB7B81802CE0"></a></p>
+
+<h5>2.2-7 IsTransitiveOnLevel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsTransitiveOnLevel</code>( <var class="Arg">G</var>, <var class="Arg">lev</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns whether the group (semigroup) <var class="Arg">G</var> acts transitively on level <var class="Arg">lev</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsTransitiveOnLevel(Group([a,b]),3);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsTransitiveOnLevel(Group([a,b]),4);</span>
+false
+</pre></div>
+
+<p><a id="X7F8E17D57C16EB88" name="X7F8E17D57C16EB88"></a></p>
+
+<h5>2.2-8 IsSelfSimilar</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsSelfSimilar</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Returns whether the group or semigroup <var class="Arg">G</var> is self-similar (see <a href="chap1_mj.html#X78C542BE846C5241"><span class="RefLink">1.1</span></a>).</p>
+
+<p><a id="X7EAB4B5B843C0EC5" name="X7EAB4B5B843C0EC5"></a></p>
+
+<h5>2.2-9 IsContracting</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsContracting</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>Given a self-similar group <var class="Arg">G</var> tries to compute whether it is contracting or not. Only a partial method is implemented (since there is no general algorithm so far). First it tries to find the nucleus up to size 50 using <code class="code">FindNucleus</code>(<var class="Arg">G</var>,50) (see <code class="func">FindNucleus</code> (<a href="chap2_mj.html#X812672F987AE878D"><span class="RefLink">2.3-18</span></a>)), then it tries to find evidence that the group is noncontracting using <code class="code">IsNoncontracting</code>(<var class="Arg">G</var>,10,10) (see <code class="func">IsNoncontracting</code> (<a href="chap2_mj.html#X782D592B7C5EC722"><span class="RefLink">2.2-10</span></a>)). If the answer was not found one can try to use <code class="code">FindNucleus</code> and <code class="code">IsNoncontracting</code> with bigger parameters. Also one can use <code class="code">SetInfoLevel(InfoAutomGrp, 3)</code> for more information to be displayed.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsContracting(Basilica);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsContracting(AutomatonGroup("a=(c,a)(1,2), b=(c,b), c=(b,a)"));</span>
+false
+</pre></div>
+
+<p><a id="X782D592B7C5EC722" name="X782D592B7C5EC722"></a></p>
+
+<h5>2.2-10 IsNoncontracting</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsNoncontracting</code>( <var class="Arg">G</var>[, <var class="Arg">max_len</var>, <var class="Arg">depth</var>] )</td><td class="tdright">(&nbsp;function&nbsp;)</td></tr></table></div>
+<p>Tries to show that the group <var class="Arg">G</var> is not contracting. Enumerates the elements of the group <var class="Arg">G</var> up to length <var class="Arg">max_len</var> until it finds an element which has a section <var class="Arg">g</var> of infinite order, such that <code class="code">OrderUsingSections</code>(<var class="Arg">g</var>, <var class="Arg">depth</var>) (see <code class="func">OrderUsingSections</code> (<a href="chap3_mj.html#X7AA2D590811B5B56"><span class="RefLink">3.2-6</span></a>)) returns <code class="code">infinity</code> and such that <var class="Arg">g</var> stabilizes some vertex and has itself as a section at this vertex. See also <code class="func">IsContracting</code> (<a href="chap2_mj.html#X7EAB4B5B843C0EC5"><span class="RefLink">2.2-9</span></a>).</p>
+
+<p>If <var class="Arg">max_len</var> and <var class="Arg">depth</var> are omitted they are assumed to be <code class="code">infinity</code> and 10, respectively.</p>
+
+<p>If <code class="code">InfoLevel</code> of <code class="code">InfoAutomGrp</code> is greater than or equal to 3 (one can set it by <code class="code">SetInfoLevel( InfoAutomGrp, 3)</code>), then the proof is printed.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(b,a)(1,2), b=(c,b), c=(c,a)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsNoncontracting(G);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := AutomatonGroup("a=(c,b)(1,2), b=(b,a), c=(a,a)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SetInfoLevel(InfoAutomGrp, 3);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsNoncontracting(H);</span>
+#I  There are 37 elements of length up to 2
+#I  There are 187 elements of length up to 3
+#I  a^2*c^-1*b^-1 is obtained from (a^2*c^-1*b^-1)^2
+    by taking sections and cyclic reductions at vertex [ 1, 1 ]
+#I  a^2*c^-1*b^-1 has b*c*a^-2 as a section at vertex [ 2 ]
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SetInfoLevel(InfoAutomGrp, 0);</span>
+</pre></div>
+
+<p><a id="X7912B6D283DD04B8" name="X7912B6D283DD04B8"></a></p>
+
+<h5>2.2-11 IsGeneratedByAutomatonOfPolynomialGrowth</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsGeneratedByAutomatonOfPolynomialGrowth</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>For a group <var class="Arg">G</var> generated by all states of a finite automaton (see <code class="func">IsAutomatonGroup</code> (<a href="chap2_mj.html#X864BCEA2879F860E"><span class="RefLink">2.1-7</span></a>)) determines whether this automaton has polynomial growth in terms of Sidki <a href="chapBib_mj.html#biBSid00">[Sid00]</a>.</p>
+
+<p>See also operations <code class="func">IsGeneratedByBoundedAutomaton</code> (<a href="chap2_mj.html#X86C9333E840E48AD"><span class="RefLink">2.2-12</span></a>) and <code class="func">PolynomialDegreeOfGrowthOfUnderlyingAutomaton</code> (<a href="chap2_mj.html#X84D01EEA7EE6C851"><span class="RefLink">2.2-13</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsGeneratedByAutomatonOfPolynomialGrowth(Basilica);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">D := AutomatonGroup( "a=(a,b)(1,2), b=(b,a)" );</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsGeneratedByAutomatonOfPolynomialGrowth(D);</span>
+false
+</pre></div>
+
+<p><a id="X86C9333E840E48AD" name="X86C9333E840E48AD"></a></p>
+
+<h5>2.2-12 IsGeneratedByBoundedAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsGeneratedByBoundedAutomaton</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>For a group <var class="Arg">G</var> generated by all states of a finite automaton (see <code class="func">IsAutomatonGroup</code> (<a href="chap2_mj.html#X864BCEA2879F860E"><span class="RefLink">2.1-7</span></a>)) determines whether this automaton is bounded in terms of Sidki <a href="chapBib_mj.html#biBSid00">[Sid00]</a>.</p>
+
+<p>See also <code class="func">IsGeneratedByAutomatonOfPolynomialGrowth</code> (<a href="chap2_mj.html#X7912B6D283DD04B8"><span class="RefLink">2.2-11</span></a>) and <code class="func">PolynomialDegreeOfGrowthOfUnderlyingAutomaton</code> (<a href="chap2_mj.html#X84D01EEA7EE6C851"><span class="RefLink">2.2-13</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsGeneratedByBoundedAutomaton(Basilica);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := AutomatonGroup("a=(a,b)(1,2), b=(b,c), c=(c,1)(1,2)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsGeneratedByBoundedAutomaton(C);</span>
+false
+</pre></div>
+
+<p><a id="X84D01EEA7EE6C851" name="X84D01EEA7EE6C851"></a></p>
+
+<h5>2.2-13 PolynomialDegreeOfGrowthOfUnderlyingAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; PolynomialDegreeOfGrowthOfUnderlyingAutomaton</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>For a group <var class="Arg">G</var> generated by all states of a finite automaton (see <code class="func">IsAutomatonGroup</code> (<a href="chap2_mj.html#X864BCEA2879F860E"><span class="RefLink">2.1-7</span></a>)) of polynomial growth in terms of Sidki <a href="chapBib_mj.html#biBSid00">[Sid00]</a> determines the degree of polynomial growth of this automaton. This degree is 0 if and only if the automaton is bounded. If the growth of automaton is exponential returns <code class="keyw">fail</code>.</p>
+
+<p>See also <code class="func">IsGeneratedByAutomatonOfPolynomialGrowth</code> (<a href="chap2_mj.html#X7912B6D283DD04B8"><span class="RefLink">2.2-11</span></a>) and <code class="func">IsGeneratedByBoundedAutomaton</code> (<a href="chap2_mj.html#X86C9333E840E48AD"><span class="RefLink">2.2-12</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PolynomialDegreeOfGrowthOfUnderlyingAutomaton(Basilica);</span>
+0
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">C := AutomatonGroup("a=(a,b)(1,2), b=(b,c), c=(c,1)(1,2)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PolynomialDegreeOfGrowthOfUnderlyingAutomaton(C);</span>
+2
+</pre></div>
+
+<p><a id="X838788A4847055F3" name="X838788A4847055F3"></a></p>
+
+<h5>2.2-14 IsOfSubexponentialGrowth</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsOfSubexponentialGrowth</code>( <var class="Arg">G</var>[, <var class="Arg">len</var>, <var class="Arg">depth</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Tries to check whether the growth function of a self-similar group <var class="Arg">G</var> is subexponential. The main part of the algorithm works as follows. It looks at all words of length up to <var class="Arg">len</var> and if for some length <span class="SimpleMath">\(l\)</span> for each word of this length <span class="SimpleMath">\(l\)</span> the sum of the lengths of all its sections at level <var class="Arg">depth</var> is less than <span class="SimpleMath">\(l\)</span>, returns <code class="keyw">true</code>. The default values of <var class="Arg">len</var> and <var class="Arg">depth</var> are 10 and 6 respectively. Setting <code class="code">SetInfoLevel(InfoAutomGrp, 3)</code> will make it print for each length the words that are not contracted. It also sometimes helps to use <code class="func">AG_UseRewritingSystem</code> (<a href="chap2_mj.html#X7A36F7B887662AB3"><span class="RefLink">2.6-1</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UseRewritingSystem(Grigorchuk_Group);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOfSubexponentialGrowth(Grigorchuk_Group,10,6);</span>
+true
+</pre></div>
+
+<p><a id="X8458E19C7F48F9BF" name="X8458E19C7F48F9BF"></a></p>
+
+<h5>2.2-15 IsAmenable</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsAmenable</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>In certain cases (for groups generated by bounded automata <a href="chapBib_mj.html#biBBKNV05">[BKN10]</a>, some virtually abelian groups or finite groups) returns <code class="keyw">true</code> if <var class="Arg">G</var> is amenable.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsAmenable(Grigorchuk_Group);</span>
+true
+</pre></div>
+
+<p><a id="X83D640187E8CABB7" name="X83D640187E8CABB7"></a></p>
+
+<h5>2.2-16 UnderlyingAutomaton</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UnderlyingAutomaton</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>For a group (or semigroup) <var class="Arg">G</var> returns an automaton generating a self-similar group (or semigroup) containing <var class="Arg">G</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">GS := AutomatonSemigroup("x=(x,y)[1,1], y=(y,y)(1,2)");</span>
+&lt; x, y &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">A := UnderlyingAutomaton(GS);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(A);</span>
+a1 = (a1, a2)[ 1, 1 ], a2 = (a2, a2)[ 2, 1 ]
+</pre></div>
+
+<p>For a subgroup of Basilica group we get the automaton generating Basilica group.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := Group([u*v^-1,v^2]);</span>
+&lt; u*v^-1, v^2 &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(UnderlyingAutomaton(H));</span>
+a1 = (a1, a1), a2 = (a3, a1)(1,2), a3 = (a2, a1)
+</pre></div>
+
+<p><a id="X7DB8091879F49497" name="X7DB8091879F49497"></a></p>
+
+<h5>2.2-17 AutomatonList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AutomatonList</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns an <code class="code">AutomatonList</code> of <code class="code">UnderlyingAutomaton</code>(<var class="Arg">G</var>) (see <code class="func">UnderlyingAutomaton</code> (<a href="chap2_mj.html#X83D640187E8CABB7"><span class="RefLink">2.2-16</span></a>)).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AutomatonList(Basilica);</span>
+[ [ 2, 5, (1,2) ], [ 1, 5, () ], [ 5, 4, (1,2) ], [ 3, 5, () ], [ 5, 5, () ] ]
+</pre></div>
+
+<p><a id="X78C9F8F27F389B78" name="X78C9F8F27F389B78"></a></p>
+
+<h5>2.2-18 RecurList</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; RecurList</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns an internal representation of the wreath recursion of the self-similar group (semigroup) containing <var class="Arg">G</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">R := SelfSimilarGroup("a=(a^-1*b,b^-1*a)(1,2), b=(a^-1,b^-1)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">RecurList(R);</span>
+[ [ [ -1, 2 ], [ -2, 1 ], (1,2) ], [ [ -1 ], [ -2 ], () ], 
+  [ [ -1, 2 ], [ -2, 1 ], (1,2) ], [ [ 1 ], [ 2 ], () ] ]
+</pre></div>
+
+<p><a id="X84AEA03381F2C86D" name="X84AEA03381F2C86D"></a></p>
+
+<h4>2.3 <span class="Heading">Operations with groups and semigroups</span></h4>
+
+<p><a id="X855F20E78552929F" name="X855F20E78552929F"></a></p>
+
+<h5>2.3-1 PermGroupOnLevel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; PermGroupOnLevel</code>( <var class="Arg">G</var>, <var class="Arg">k</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the group of permutations induced by the action of the group <var class="Arg">G</var> at the <var class="Arg">k</var>-th level.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PermGroupOnLevel(Basilica, 4);</span>
+Group([ (1,11,3,9)(2,12,4,10)(5,13)(6,14)(7,15)(8,16), (1,6,2,5)(3,7)(4,8) ])
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := PermGroupOnLevel(Group([u,v^2]),4);</span>
+Group([ (1,11,3,9)(2,12,4,10)(5,13)(6,14)(7,15)(8,16), (1,2)(5,6) ])
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(H);</span>
+64
+</pre></div>
+
+<p><a id="X7C82D6C886101D6C" name="X7C82D6C886101D6C"></a></p>
+
+<h5>2.3-2 TransformationSemigroupOnLevel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; TransformationSemigroupOnLevel</code>( <var class="Arg">G</var>, <var class="Arg">k</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the semigroup of transformations induced by the action of the semigroup <var class="Arg">G</var> at the <var class="Arg">k</var>-th level.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := AutomatonSemigroup("y=(1,u)[1,1],u=(y,u)(1,2)");</span>
+&lt; 1, y, u &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := TransformationSemigroupOnLevel(S,3);</span>
+&lt;transformation monoid of degree 8 with 2 generators&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(T);</span>
+11
+</pre></div>
+
+<p><a id="X81BB25667B7DB99A" name="X81BB25667B7DB99A"></a></p>
+
+<h5>2.3-3 StabilizerOfLevel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; StabilizerOfLevel</code>( <var class="Arg">G</var>, <var class="Arg">k</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the stabilizer of the <var class="Arg">k</var>-th level.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">StabilizerOfLevel(Basilica, 2);</span>
+&lt; u^2, v^2, u*v^2*u^-1, v*u^2*v^-1, u*v*u^2*v^-1*u^-1, (v*u)^2*(v^-1*u^-1)^2, \
+v*u*v^2*u^-1*v^-1, (u*v)^2*u*v^-1*u^-1*v^-1, (u*v)^2*v*u^-1*v^-1*u^-1 &gt;
+</pre></div>
+
+<p><a id="X7EAD7F237D501B76" name="X7EAD7F237D501B76"></a></p>
+
+<h5>2.3-4 StabilizerOfFirstLevel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; StabilizerOfFirstLevel</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the stabilizer of the first level, see also <code class="func">StabilizerOfLevel</code> (<a href="chap2_mj.html#X81BB25667B7DB99A"><span class="RefLink">2.3-3</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">StabilizerOfFirstLevel(Basilica);</span>
+&lt; v, u^2, u*v*u^-1 &gt;
+</pre></div>
+
+<p><a id="X7FCA56698668367C" name="X7FCA56698668367C"></a></p>
+
+<h5>2.3-5 StabilizerOfVertex</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; StabilizerOfVertex</code>( <var class="Arg">G</var>, <var class="Arg">v</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the stabilizer of the vertex <var class="Arg">v</var>. Here <var class="Arg">v</var> can be a list representing a vertex, or a positive integer representing a vertex at the first level.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">StabilizerOfVertex(Basilica, [1,2,1]);</span>
+&lt; u^2, u*v*u^-1, v^2, v*u*v*u^-1*v^-1, v*u^-1*v*u*v^-1, v*u^4*v^-1, v*u^2*v^2*\
+u^-2*v^-1, (v*u^2)^2*v^-1*u^-2*v^-1, v*u*(u*v)^2*u^-1*v^-1*u^-2*v^-1 &gt;
+</pre></div>
+
+<p><a id="X84E6CC337FC3E89D" name="X84E6CC337FC3E89D"></a></p>
+
+<h5>2.3-6 FixesLevel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FixesLevel</code>( <var class="Arg">obj</var>, <var class="Arg">lev</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns whether <var class="Arg">obj</var> fixes level <var class="Arg">lev</var>, i.e. fixes every vertex at the level <var class="Arg">lev</var>.</p>
+
+<p><a id="X87EF84CC871CEA75" name="X87EF84CC871CEA75"></a></p>
+
+<h5>2.3-7 FixesVertex</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FixesVertex</code>( <var class="Arg">obj</var>, <var class="Arg">v</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns whether <var class="Arg">obj</var> fixes the vertex <var class="Arg">v</var>. The vertex <var class="Arg">v</var> may be given as a list, or as a positive integer, in which case it denotes the <var class="Arg">v</var>-th vertex at the first level.</p>
+
+<p><a id="X8769E8DA80BC96C1" name="X8769E8DA80BC96C1"></a></p>
+
+<h5>2.3-8 Projection</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Projection</code>( <var class="Arg">G</var>, <var class="Arg">v</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ProjectionNC</code>( <var class="Arg">G</var>, <var class="Arg">v</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the projection of the group <var class="Arg">G</var> at the vertex <var class="Arg">v</var>. The group <var class="Arg">G</var> must fix the vertex <var class="Arg">v</var>, otherwise <code class="code">Error</code>() will be called. The operation <code class="code">ProjectionNC</code> does the same thing, except it does not check whether <var class="Arg">G</var> fixes the vertex <var class="Arg">v</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Projection(StabilizerOfVertex(Basilica, [1,2,1]), [1,2,1]);</span>
+&lt; u, v &gt;
+</pre></div>
+
+<p><a id="X7B2D4C06871A9139" name="X7B2D4C06871A9139"></a></p>
+
+<h5>2.3-9 ProjStab</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ProjStab</code>( <var class="Arg">G</var>, <var class="Arg">v</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the projection of the stabilizer of <var class="Arg">v</var> at itself. It is a shortcut for <code class="code">Projection</code>(<code class="code">StabilizerOfVertex</code>(G, v), v) (see <code class="func">Projection</code> (<a href="chap2_mj.html#X8769E8DA80BC96C1"><span class="RefLink">2.3-8</span></a>), <code class="func">StabilizerOfVertex</code> (<a href="chap2_mj.html#X7FCA56698668367C"><span class="RefLink">2.3-5</span></a>)).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ProjStab(Basilica, [1,2,1]);</span>
+&lt; u, v &gt;
+</pre></div>
+
+<p><a id="X83295657854288C6" name="X83295657854288C6"></a></p>
+
+<h5>2.3-10 FindGroupRelations</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindGroupRelations</code>( <var class="Arg">G</var>[, <var class="Arg">max_len</var>, <var class="Arg">max_num_rels</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindGroupRelations</code>( <var class="Arg">subs_words</var>[, <var class="Arg">names</var>, <var class="Arg">max_len</var>, <var class="Arg">max_num_rels</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Finds group relations between the generators of the group <var class="Arg">G</var> or in the group generated by <var class="Arg">subs_words</var>. Stops after investigating all words of length up to <var class="Arg">max_len</var> elements or when it finds <var class="Arg">max_num_rels</var> relations. The optional argument <var class="Arg">names</var> is a list of names of generators of the same length as <var class="Arg">subs_words</var>. If this argument is given the relations are given in terms of these names. Otherwise they are given in terms of the elements of the group generated by <var class="Arg">subs_words</var>. If <var class="Arg">max_len</var> or <var class="Arg">max_num_rels</var> are not specified, they are assumed to be <code class="code">infinity</code>. Note that if the rewriting system (see <code class="func">AG_UseRewritingSystem</code> (<a href="chap2_mj.html#X7A36F7B887662AB3"><span class="RefLink">2.6-1</span></a>)) for group <var class="Arg">G</var> is used, then this operation returns relations not contained in the rewriting system rules (see <code class="func">AG_RewritingSystemRules</code> (<a href="chap2_mj.html#X83F4BA3E8617790F"><span class="RefLink">2.6-4</span></a>)). This operation can be applied to any group, not only to a group generated by automata.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindGroupRelations(Basilica, 6);</span>
+v*u*v*u^-1*v^-1*u*v^-1*u^-1
+v*u^2*v^-1*u^2*v*u^-2*v^-1*u^-2
+v^2*u*v^2*u^-1*v^-2*u*v^-2*u^-1
+[ v*u*v*u^-1*v^-1*u*v^-1*u^-1, v*u^2*v^-1*u^2*v*u^-2*v^-1*u^-2, 
+  v^2*u*v^2*u^-1*v^-2*u*v^-2*u^-1 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindGroupRelations([u*v^-1, v*u], ["x", "y"], 5);</span>
+y*x^2*y*x^-1*y^-2*x^-1
+[ y*x^2*y*x^-1*y^-2*x^-1 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindGroupRelations([u*v^-1, v*u], 5);</span>
+u^-2*v*u^-2*v^-1*u^2*v*u^2*v^-1
+[ u^-2*v*u^-2*v^-1*u^2*v*u^2*v^-1 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindGroupRelations([(1,2)(3,4), (1,2,3)], ["x", "y"]);</span>
+x^2
+y^-3
+(y^-1*x)^3
+[ x^2, y^-3, (y^-1*x)^3 ]
+</pre></div>
+
+<p><a id="X7D7802FA7B42A437" name="X7D7802FA7B42A437"></a></p>
+
+<h5>2.3-11 FindSemigroupRelations</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindSemigroupRelations</code>( <var class="Arg">G</var>[, <var class="Arg">max_len</var>, <var class="Arg">max_num_rels</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindSemigroupRelations</code>( <var class="Arg">subs_words</var>[, <var class="Arg">names</var>, <var class="Arg">max_len</var>, <var class="Arg">max_num_rels</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Finds semigroup relations between the generators of the group or semigroup <var class="Arg">G</var>, or in the semigroup generated by <var class="Arg">subs_words</var>. The arguments have the same meaning as in <code class="func">FindGroupRelations</code> (<a href="chap2_mj.html#X83295657854288C6"><span class="RefLink">2.3-10</span></a>). It returns a list of pairs of equal words. In order to make the list of relations shorter it also tries to remove relations that can be derived from the known ones. Note, that by default the trivial automorphism is not included in every semigroup. So if one needs to find relations of the form <span class="SimpleMath">\(w=1\)</span> one has to define <var class="Arg">G</var> as a monoid or to include the trivial automorphism into <var class="Arg">subs_words</var> (for instance, as <code class="code">One(g)</code> for any element <code class="code">g</code> acting on the same tree). This operation can be applied for any semigroup, not only for a semigroup generated by automata.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindSemigroupRelations([u*v^-1, v*u], ["x", "y"], 6);</span>
+y*x^2*y = x*y^2*x
+y*x^3*y^2 = x^2*y^3*x
+y^2*x^3*y = x*y^3*x^2
+[ [ y*x^2*y, x*y^2*x ], [ y*x^3*y^2, x^2*y^3*x ], [ y^2*x^3*y, x*y^3*x^2 ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindSemigroupRelations([u*v^-1, v*u],6);</span>
+v*u^2*v^-1*u^2 = u^2*v*u^2*v^-1
+v*u*(u*v^-1)^2*u^2*v*u = u*v^-1*u*(u*v)^2*u^2*v^-1
+(v*u)^2*(u*v^-1)^2*u^2 = u*(u*v)^2*u*(u*v^-1)^2
+[ [ v*u^2*v^-1*u^2, u^2*v*u^2*v^-1 ], 
+  [ v*u*(u*v^-1)^2*u^2*v*u, u*v^-1*u*(u*v)^2*u^2*v^-1 ], 
+  [ (v*u)^2*(u*v^-1)^2*u^2, u*(u*v)^2*u*(u*v^-1)^2 ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">x := Transformation([1,1,2]);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">y := Transformation([2,2,3]);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindSemigroupRelations([x,y],["x","y"]);</span>
+y*x = x
+y^2 = y
+x^3 = x^2
+x^2*y = x*y
+[ [ y*x, x ], [ y^2, y ], [ x^3, x^2 ], [ x^2*y, x*y ] ]
+</pre></div>
+
+<p><a id="X83ADF8287ED0668E" name="X83ADF8287ED0668E"></a></p>
+
+<h5>2.3-12 Iterator</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Iterator</code>( <var class="Arg">G</var>[, <var class="Arg">max_len</var>] )</td><td class="tdright">(&nbsp;method&nbsp;)</td></tr></table></div>
+<p>Provides a possibility to loop over elements of a group (semigroup, monoid) generated by automata. If <var class="Arg">max_len</var> is given, it stops after enumerating all elements of length up to <var class="Arg">max_len</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">iter := Iterator(Grigorchuk_Group, 5);</span>
+&lt;iterator&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">l:=[];;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">for g in iter do</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">     if Order(g)=16 then Add(l,g); fi;</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">   od;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">l;</span>
+[ b*a, a*b, d*a*c, c*a*d, d*a*c*a, d*a*b*a, c*a*d*a, b*a*d*a, a*d*a*c, 
+  a*d*a*b, a*c*a*d, a*b*a*d, (c*a)^2*b, c*(a*b)^2, b*(a*c)^2, (b*a)^2*c, 
+  a*d*a*c*a, a*c*a*d*a ]
+</pre></div>
+
+<p><a id="X83417E4C870EE40A" name="X83417E4C870EE40A"></a></p>
+
+<h5>2.3-13 FindElement</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindElement</code>( <var class="Arg">G</var>, <var class="Arg">func</var>, <var class="Arg">val</var>, <var class="Arg">max_len</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindElements</code>( <var class="Arg">G</var>, <var class="Arg">func</var>, <var class="Arg">val</var>, <var class="Arg">max_len</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>The first function enumerates elements of the group (semigroup, monoid) <var class="Arg">G</var> until it finds an element <span class="SimpleMath">\(g\)</span> of length at most <var class="Arg">max_len</var>, for which <var class="Arg">func</var>(<span class="SimpleMath">\(g\)</span>)=<var class="Arg">val</var>. Returns <span class="SimpleMath">\(g\)</span> if such an element was found and <code class="keyw">fail</code> otherwise.</p>
+
+<p>The second function enumerates elements of the group (semigroup, monoid) of length at most <var class="Arg">max_len</var> and returns the list of elements <span class="SimpleMath">\(g\)</span>, for which <var class="Arg">func</var>(<span class="SimpleMath">\(g\)</span>)=<var class="Arg">val</var>.</p>
+
+<p>These functions are based on <code class="code">Iterator</code> operation (see <code class="func">Iterator</code> (<a href="chap2_mj.html#X83ADF8287ED0668E"><span class="RefLink">2.3-12</span></a>)), so can be applied in more general settings whenever <strong class="pkg">GAP</strong> knows how to solve word problem in the group. The following example illustrates how to find an element of order 16 in Grigorchuk group and the list of all such elements of length at most 5.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindElement(Grigorchuk_Group, Order, 16, 5);</span>
+a*b
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindElements(Grigorchuk_Group,Order,16,5);</span>
+[ a*b, b*a, c*a*d, d*a*c, a*b*a*d, a*c*a*d, a*d*a*b, a*d*a*c, b*a*d*a, 
+  c*a*d*a, d*a*b*a, d*a*c*a, a*c*a*d*a, a*d*a*c*a, (b*a)^2*c, b*(a*c)^2, 
+  c*(a*b)^2, (c*a)^2*b ]
+</pre></div>
+
+<p><a id="X7DB0A7897B5BB4C2" name="X7DB0A7897B5BB4C2"></a></p>
+
+<h5>2.3-14 FindElementOfInfiniteOrder</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindElementOfInfiniteOrder</code>( <var class="Arg">G</var>, <var class="Arg">max_len</var>, <var class="Arg">depth</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindElementsOfInfiniteOrder</code>( <var class="Arg">G</var>, <var class="Arg">max_len</var>, <var class="Arg">depth</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>The first function enumerates elements of the group <var class="Arg">G</var> up to length <var class="Arg">max_len</var> until it finds an element <span class="SimpleMath">\(g\)</span> of infinite order, such that <code class="code">OrderUsingSections</code>(<span class="SimpleMath">\(g\)</span>,<var class="Arg">depth</var>) (see <code class="func">OrderUsingSections</code> (<a href="chap3_mj.html#X7AA2D590811B5B56"><span class="RefLink">3.2-6</span></a>)) is <code class="code">infinity</code>. In other words all sections of every element up to depth <var class="Arg">depth</var> are investigated. In case if the element belongs to the group generated by bounded automaton (see <code class="func">IsGeneratedByBoundedAutomaton</code> (<a href="chap2_mj.html#X86C9333E840E48AD"><span class="RefLink">2.2-12</span></a>)) one can set <var class="Arg">depth</var> to be <code class="code">infinity</code>.</p>
+
+<p>The second function returns the list of all such elements up to length <var class="Arg">max_len</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(1,1)(1,2), b=(a,c), c=(b,1)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindElementOfInfiniteOrder(G, 5, 10);</span>
+a*b*c
+</pre></div>
+
+<p><a id="X845E2BC980A7EA26" name="X845E2BC980A7EA26"></a></p>
+
+<h5>2.3-15 SphericallyTransitiveElement</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; SphericallyTransitiveElement</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>For a self-similar group <var class="Arg">G</var> acting on a binary tree returns an element of <var class="Arg">G</var> acting spherically transitively on the levels of the tree if such an element exists and <code class="keyw">fail</code> otherwise. See also <code class="code">ContainsSphericallyTransitiveElement</code> (<code class="func">ContainsSphericallyTransitiveElement</code> (<a href="chap2_mj.html#X7A1185627D1922F4"><span class="RefLink">2.2-6</span></a>)).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SphericallyTransitiveElement(Basilica);</span>
+u*v
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := SelfSimilarGroup("a=(a^-1*b^-1,1)(1,2), b=(b^-1,a*b)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">SphericallyTransitiveElement(G);</span>
+fail
+</pre></div>
+
+<p><a id="X79CEBED77A3809DA" name="X79CEBED77A3809DA"></a></p>
+
+<h5>2.3-16 Growth</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Growth</code>( <var class="Arg">G</var>, <var class="Arg">max_len</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns a list of the first values of the growth function of a group (semigroup, monoid) <var class="Arg">G</var>. Writing <span class="SimpleMath">\(n\)</span> for <var class="Arg">max_len</var>: if <var class="Arg">G</var> is a monoid it computes the growth function at <span class="SimpleMath">\(\{0,1,\ldots,n\}\)</span>, and for a semigroup without identity at <span class="SimpleMath">\(\{1,\ldots,n\}\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Growth(Grigorchuk_Group, 7);</span>
+There are 11 elements of length up to 2
+There are 23 elements of length up to 3
+There are 40 elements of length up to 4
+There are 68 elements of length up to 5
+There are 108 elements of length up to 6
+There are 176 elements of length up to 7
+[ 1, 5, 11, 23, 40, 68, 108, 176 ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := AutomatonSemigroup("a=(a,b)[1,1], b=(b,a)(1,2)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Growth(H,6);</span>
+[ 2, 6, 14, 30, 62, 126 ]
+</pre></div>
+
+<p><a id="X78D70F6887676BD5" name="X78D70F6887676BD5"></a></p>
+
+<h5>2.3-17 ListOfElements</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ListOfElements</code>( <var class="Arg">G</var>, <var class="Arg">max_len</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the list of all different elements of a group (semigroup, monoid) <var class="Arg">G</var> up to length <var class="Arg">max_len</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ListOfElements(Grigorchuk_Group, 3);</span>
+[ 1, a, b, c, d, a*b, a*c, a*d, b*a, c*a, d*a, a*b*a, a*c*a, a*d*a, b*a*b, 
+  b*a*c, b*a*d, c*a*b, c*a*c, c*a*d, d*a*b, d*a*c, d*a*d ]
+</pre></div>
+
+<p><a id="X812672F987AE878D" name="X812672F987AE878D"></a></p>
+
+<h5>2.3-18 FindNucleus</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; FindNucleus</code>( <var class="Arg">G</var>[, <var class="Arg">max_nucl</var>, <var class="Arg">print_info</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Given a self-similar group <var class="Arg">G</var> it tries to find its nucleus. If <var class="Arg">G</var> is not contracting it will loop forever. When it finds the nucleus it returns the triple [<code class="code">GroupNucleus</code>(<var class="Arg">G</var>), <code class="code">GeneratingSetWithNucleus</code>(<var class="Arg">G</var>), <code class="code">GeneratingSetWithNucleusAutom</code>(<var class="Arg">G</var>)] (see <code class="func">GroupNucleus</code> (<a href="chap2_mj.html#X86733C487FAF65DE"><span class="RefLink">2.5-1</span></a>), <code class="func">GeneratingSetWithNucleus</code> (<a href="chap2_mj.html#X7F9E9654874F1EAB"><span class="RefLink">2.5-2</span></a>), <code class="func">GeneratingSetWithNucleusAutom</code> (<a href="chap2_mj.html#X8407B288836BA0B1"><span class="RefLink">2.5-3</span></a>)).</p>
+
+<p>If <var class="Arg">max_nucl</var> is given it stops after finding <var class="Arg">max_nucl</var> elements that need to be in the nucleus and returns <code class="keyw">fail</code> if the nucleus was not found.</p>
+
+<p>An optional argument <var class="Arg">print_info</var> is a boolean telling whether to print results of intermediate computations. The default value is <code class="keyw">true</code>.</p>
+
+<p>Use <code class="func">IsNoncontracting</code> (<a href="chap2_mj.html#X782D592B7C5EC722"><span class="RefLink">2.2-10</span></a>) to try to show that <var class="Arg">G</var> is noncontracting.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindNucleus(Basilica);</span>
+Trying generating set with 5 elements
+Elements added:[ u^-1*v, v^-1*u ]
+Trying generating set with 7 elements
+[ [ 1, u, v, u^-1, v^-1, u^-1*v, v^-1*u ], 
+  [ 1, u, v, u^-1, v^-1, u^-1*v, v^-1*u ], &lt;automaton&gt; ]
+</pre></div>
+
+<p><a id="X7C37D08E81209C1B" name="X7C37D08E81209C1B"></a></p>
+
+<h5>2.3-19 LevelOfFaithfulAction</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; LevelOfFaithfulAction</code>( <var class="Arg">G</var>[, <var class="Arg">max_lev</var>] )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>For a given finite self-similar group <var class="Arg">G</var> determines the smallest level of the tree, where <var class="Arg">G</var> acts faithfully, i.e. the stabilizer of this level in <var class="Arg">G</var> is trivial. The idea here is that for a self-similar group all nontrivial level stabilizers are different. If <var class="Arg">max_lev</var> is given it finds only first <var class="Arg">max_lev</var> quotients by stabilizers and if all of them have different size it returns <code class="keyw">fail</code>. If <var class="Arg">G</var> is infinite and <var class="Arg">max_lev</var> is not specified it will loop forever.</p>
+
+<p>See also <code class="func">IsomorphismPermGroup</code> (<a href="chap2_mj.html#X80B7B1C783AA1567"><span class="RefLink">2.3-20</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := SelfSimilarGroup("a=(a,a)(1,2), b=(a,a), c=(b,a)(1,2)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LevelOfFaithfulAction(H);</span>
+3
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(H);</span>
+16
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Adding_Machine := AutomatonGroup("a=(1,a)(1,2)");</span>
+&lt; a &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LevelOfFaithfulAction(Adding_Machine, 10);</span>
+fail
+</pre></div>
+
+<p><a id="X80B7B1C783AA1567" name="X80B7B1C783AA1567"></a></p>
+
+<h5>2.3-20 IsomorphismPermGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsomorphismPermGroup</code>( <var class="Arg">G</var>[, <var class="Arg">max_lev</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>For a given finite group <var class="Arg">G</var> generated by initial automata or by elements defined by wreath recursion computes an isomorphism from <var class="Arg">G</var> into a finite permutational group. If <var class="Arg">G</var> is not known to be self-similar (see <code class="func">IsSelfSimilar</code> (<a href="chap2_mj.html#X7F8E17D57C16EB88"><span class="RefLink">2.2-8</span></a>)) the isomorphism is based on the regular representation, which works generally much slower. If <var class="Arg">G</var> is self-similar there is a level of the tree (see <code class="func">LevelOfFaithfulAction</code> (<a href="chap2_mj.html#X7C37D08E81209C1B"><span class="RefLink">2.3-19</span></a>)), where <var class="Arg">G</var> acts faithfully. The corresponding representation is returned in this case. If <var class="Arg">max_lev</var> is given it finds only the first <var class="Arg">max_lev</var> quotients by stabilizers and if all of them have different size it returns <code class="keyw">fail</code>. If <var class="Arg">G</var> is infinite and <var class="Arg">max_lev</var> is not specified it will loop forever.</p>
+
+<p>For example, consider a subgroup <span class="SimpleMath">\(\langle a, b\rangle\)</span> of Grigorchuk group.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f := IsomorphismPermGroup(Group(a, b));</span>
+MappingByFunction( &lt; a, b &gt;, Group([ (1,2)(3,5)(4,6)(7,9)(8,10)(11,13)(12,14)
+  (15,17)(16,18)(19,21)(20,22)(23,25)(24,26)(27,29)(28,30)(31,32), (1,3)(2,4)
+  (5,7)(6,8)(9,11)(10,12)(13,15)(14,16)(17,19)(18,20)(21,23)(22,24)(25,27)
+  (26,28)(29,31)(30,32) ]), function( g ) ... end, function( b ) ... end )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(Image(f));</span>
+32
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := SelfSimilarGroup("a=(a*b,1)(1,2), b=(1,b*a^-1)(1,2), c=(b, a*b)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">f1 := IsomorphismPermGroup(H);</span>
+MappingByFunction( &lt; a, b, c &gt;, Group([ (1,3)(2,4), (1,3)(2,4), (1,2) 
+ ]), function( g ) ... end, function( b ) ... end )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(Image(f1));</span>
+8
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreImagesRepresentative(f1, (1,3,2,4));</span>
+a*c
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">(a*c)^f1;</span>
+(1,3,2,4)
+</pre></div>
+
+<p><a id="X79730D657AB219DB" name="X79730D657AB219DB"></a></p>
+
+<h5>2.3-21 Random</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; Random</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns a random element of a group (semigroup) <var class="Arg">G</var>. The operation is based on the generator of random elements in free groups and semigroups.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Random( Basilica );</span>
+v*u^-3
+</pre></div>
+
+<p><a id="X7D3FB5A58023007F" name="X7D3FB5A58023007F"></a></p>
+
+<h5>2.3-22 MarkovOperator</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MarkovOperator</code>( <var class="Arg">G</var>, <var class="Arg">lev</var>, <var class="Arg">weights</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Computes the matrix of the Markov operator related to the (semi)group <var class="Arg">G</var> on the <var class="Arg">lev</var>-th level of the tree. If <var class="Arg">G</var> is a group generated by <span class="SimpleMath">\(g_1,g_2,\ldots,g_n\)</span>, then the Markov operator is defined as <span class="SimpleMath">\((\mathrm{PermOnLevelAsMatrix}(g_1)+\cdots+\mathrm{PermOnLevelAsMatrix}(g_n)+ \mathrm{PermOnLevelAsMatrix}(g_1^{-1})+\cdots+\mathrm{PermOnLevelAsMatrix}(g_n^{-1}))/(2*n)\)</span>. If <var class="Arg">S</var> is a semigroup generated by <span class="SimpleMath">\(s_1,s_2,\ldots,s_n\)</span>, then the Markov operator is defined similarly with <code class="code">PermOnLevelAsMatrix</code> being replaced with <code class="code">TransformationOnLevelAsMatrix</code>. If the list of <var class="Arg">weights</var> is given, uses its entries as coefficients of operators corresponding to the generators of a group or semigroup. In the case of a group, the length of <var class="Arg">weights</var> must be twice as big as the number of generators of <var class="Arg">G</var>. The list <var class="Arg">weights</var> may consist either of numbers or of strings representing the names of indeterminates. See also <code class="func">PermOnLevelAsMatrix</code> (<a href="chap3_mj.html#X85D4AA9B7A49D2DD"><span class="RefLink">3.2-9</span></a>) and <code class="func">TransformationOnLevelAsMatrix</code> (<a href="chap3_mj.html#X7DB909C185592102"><span class="RefLink">3.2-11</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">L := AutomatonGroup("p=(p,q)(1,2), q=(p,q)");</span>
+&lt; p, q &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MarkovOperator(L, 3);</span>
+[ [ 0, 0, 1/4, 1/4, 0, 1/4, 0, 1/4 ], [ 0, 0, 1/4, 1/4, 1/4, 0, 1/4, 0 ], 
+  [ 1/4, 1/4, 0, 0, 1/4, 0, 1/4, 0 ], [ 1/4, 1/4, 0, 0, 0, 1/4, 0, 1/4 ], 
+  [ 0, 1/4, 1/4, 0, 0, 1/2, 0, 0 ], [ 1/4, 0, 0, 1/4, 1/2, 0, 0, 0 ], 
+  [ 0, 1/4, 1/4, 0, 0, 0, 1/2, 0 ], [ 1/4, 0, 0, 1/4, 0, 0, 0, 1/2 ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MarkovOperator(L,3,["a","b","c","d"]);</span>
+[ [ 0, 0, d, b, 0, c, 0, a ], [ 0, 0, b, d, c, 0, a, 0 ], 
+  [ b, d, 0, 0, a, 0, c, 0 ], [ d, b, 0, 0, 0, a, 0, c ], 
+  [ 0, a, c, 0, 0, b+d, 0, 0 ], [ a, 0, 0, c, b+d, 0, 0, 0 ], 
+  [ 0, c, a, 0, 0, 0, b+d, 0 ], [ c, 0, 0, a, 0, 0, 0, b+d ] ]
+</pre></div>
+
+<p>In the case of semigroups we have:</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := AutomatonSemigroup("c=(c,d)[1,1],d=(c,c)(1,2)");</span>
+&lt; c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MarkovOperator(S,3,["w1","w2"]);</span>
+[ [ w1, 0, 0, 0, w2, 0, 0, 0 ], [ w1, 0, 0, 0, w2, 0, 0, 0 ], 
+  [ 0, w1, 0, 0, 0, w2, 0, 0 ], [ w1, 0, 0, 0, w2, 0, 0, 0 ], 
+  [ w2, 0, w1, 0, 0, 0, 0, 0 ], [ w2, 0, w1, 0, 0, 0, 0, 0 ], 
+  [ w1, w2, 0, 0, 0, 0, 0, 0 ], [ w1+w2, 0, 0, 0, 0, 0, 0, 0 ] ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">MarkovOperator(S,3,[1/3,2/3]);</span>
+[ [ 1/3, 0, 0, 0, 2/3, 0, 0, 0 ], [ 1/3, 0, 0, 0, 2/3, 0, 0, 0 ], 
+  [ 0, 1/3, 0, 0, 0, 2/3, 0, 0 ], [ 1/3, 0, 0, 0, 2/3, 0, 0, 0 ], 
+  [ 2/3, 0, 1/3, 0, 0, 0, 0, 0 ], [ 2/3, 0, 1/3, 0, 0, 0, 0, 0 ], 
+  [ 1/3, 2/3, 0, 0, 0, 0, 0, 0 ], [ 1, 0, 0, 0, 0, 0, 0, 0 ] ]
+</pre></div>
+
+<p><a id="X816AA6157C3968F9" name="X816AA6157C3968F9"></a></p>
+
+<h5>2.3-23 MihailovaSystem</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MihailovaSystem</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>In the case when <var class="Arg">G</var> is an automaton fractal group acting on a binary tree, computes the generating set for the first level stabilizer in G such that the sections of these generators at the first level, viewed as elements of <span class="SimpleMath">\(F_r\times F_r\)</span>, are in Mihailova normal form. See <a href="chapBib_mj.html#biBGSESS">[GS14]</a> for details.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(b,c)(1,2),b=(a,c),c=(a,a)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">M := MihailovaSystem(G);</span>
+[ c^-1*b, c^-1*b^-1*c*a^-1*b*c*b^-1*a, a^-1*b*c*b^-1*a, a*c^-1*b^-1*a*c, 
+  c^-1*a^-1*b*c*a ]
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">for g in M do</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">     Print(g,"=",Decompose(g),"\n");</span>
+<span class="GAPprompt">&gt;</span> <span class="GAPinput">   od;</span>
+c^-1*b=(1, a^-1*c)
+c^-1*b^-1*c*a^-1*b*c*b^-1*a=(1, a^-1*c^-1*a*b^-1*a*b)
+a^-1*b*c*b^-1*a=(a, b^-1*a*b)
+a*c^-1*b^-1*a*c=(b, c*a^-2*b*a)
+c^-1*a^-1*b*c*a=(c, a^-1*b^-1*a^2*b)
+</pre></div>
+
+<p><a id="X7B671D45859C1836" name="X7B671D45859C1836"></a></p>
+
+<h5>2.3-24 AbelImage</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AbelImage</code>( <var class="Arg">obj</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns image of <var class="Arg">obj</var> in the canonical projection onto the abelianization of the full group of tree automorphisms, represented as a subgroup of the additive group of rational functions.</p>
+
+<p><a id="X8286D0BD8774B57D" name="X8286D0BD8774B57D"></a></p>
+
+<h5>2.3-25 DiagonalPower</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DiagonalPower</code>( <var class="Arg">fam</var>[, <var class="Arg">k</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>For a given automaton group <var class="Arg">G</var> acting on alphabet <span class="SimpleMath">\(X\)</span> and corresponding family <var class="Arg">fam</var> of automata one can consider the action of <span class="SimpleMath">\(\textit{G}^{\textit{k}}\)</span> on <span class="SimpleMath">\(X^{\textit{k}}\)</span> defined by <span class="SimpleMath">\((x_1,x_2,\ldots, x_k)^{(g_1,g_2,\ldots,g_k)}=(x_1^{g_1},x_2^{g_2},\ldots,x_k^{g_k})\)</span>. This function constructs a self-similar group, which encodes this action. If <var class="Arg">k</var> is not given it is assumed to be <span class="SimpleMath">\(2\)</span>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">S := DiagonalPower(UnderlyingAutomFamily(Basilica));</span>
+&lt; uu, uv, u1, vu, vv, v1, 1u, 1v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Decompose(uu);</span>
+(vv, v1, 1v, 1)(1,4)(2,3)
+</pre></div>
+
+<p><a id="X831ACA907E452ABE" name="X831ACA907E452ABE"></a></p>
+
+<h5>2.3-26 MultAutomAlphabet</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MultAutomAlphabet</code>( <var class="Arg">fam</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p><a id="X7B6568EC7BC4AC22" name="X7B6568EC7BC4AC22"></a></p>
+
+<h5>2.3-27 UnderlyingAutomFamily</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UnderlyingAutomFamily</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Returns the family to which the elements of <var class="Arg">G</var> belong.</p>
+
+<p><a id="X850BFE49852E999B" name="X850BFE49852E999B"></a></p>
+
+<h4>2.4 <span class="Heading">Self-similar groups and semigroups defined by the wreath recursion</span></h4>
+
+<p><a id="X7B7C74BF8090EB9D" name="X7B7C74BF8090EB9D"></a></p>
+
+<h5>2.4-1 IsFiniteState</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsFiniteState</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;property&nbsp;)</td></tr></table></div>
+<p>For a group or semigroup of homomorphisms of the tree defined using a wreath recursion, returns <code class="keyw">true</code> if all generators can be represented as finite automata (have finitely many different sections). It will never stop if the free reduction of words is not sufficient to establish the finite-state property or if the group is not finite-state. In case <var class="Arg">G</var> is a finite-state group it automatically computes the attributes <code class="code">UnderlyingAutomatonGroup</code>(<var class="Arg">G</var>) (<code class="func">UnderlyingAutomatonGroup</code> (<a href="chap2_mj.html#X7878E4F67C06CD5F"><span class="RefLink">2.4-4</span></a>)), <code class="code">IsomorphicAutomGroup</code>(<var class="Arg">G</var>) (<code class="func">IsomorphicAutomGroup</code> (<a href="chap2_mj.html#X8433EB1C8376F012"><span class="RefLink">2.4-2</span></a>)) and <code class="code">MonomorphismToAutomatonGroup</code>(<var class="Arg">G</var>) (<code class="func">MonomorphismToAutomatonGroup</code> (<a href="chap2_mj.html#X78A08B4B82D9D83D"><span class="RefLink">2.4-6</span></a>)). For a finite-state semigroup it computes the corresponding attributes <code class="code">UnderlyingAutomatonSemigroup</code>(<var class="Arg">G</var>) (<code class="func">UnderlyingAutomatonSemigroup</code> (<a href="chap2_mj.html#X852BFEDF7A320ACE"><span class="RefLink">2.4-5</span></a>)), <code class="code">IsomorphicAutomSemigroup</code>(<var class="Arg">G</var>) (<code class="func">IsomorphicAutomSemigroup</code> (<a href="chap2_mj.html#X81DF62AD7C96E338"><span class="RefLink">2.4-3</span></a>)) and <code class="code">MonomorphismToAutomatonSemigroup</code>(<var class="Arg">G</var>) (<code class="func">MonomorphismToAutomatonSemigroup</code> (<a href="chap2_mj.html#X83ECDFC17D3DBF8F"><span class="RefLink">2.4-7</span></a>)).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">W := SelfSimilarGroup("x=(x^-1,y)(1,2), y=(z^-1,1)(1,2), z=(1,x*y)");</span>
+&lt; x, y, z &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsFiniteState(W);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(GeneratorsOfGroup(UnderlyingAutomatonGroup(W)));</span>
+50
+</pre></div>
+
+<p><a id="X8433EB1C8376F012" name="X8433EB1C8376F012"></a></p>
+
+<h5>2.4-2 IsomorphicAutomGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsomorphicAutomGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>In case <var class="Arg">G</var> is finite-state tries to compute a group generated by automata, isomorphic to <var class="Arg">G</var>, which is a subgroup of <code class="code">UnderlyingAutomatonGroup</code>(<var class="Arg">G</var>) (see <code class="func">UnderlyingAutomatonGroup</code> (<a href="chap2_mj.html#X7878E4F67C06CD5F"><span class="RefLink">2.4-4</span></a>)). The natural isomorphism between <var class="Arg">G</var> and <code class="code">IsomorphicAutomGroup</code>(<var class="Arg">G</var>) is stored in the attribute <code class="code">MonomorphismToAutomatonGroup</code>(<var class="Arg">G</var>) (<code class="func">MonomorphismToAutomatonGroup</code> (<a href="chap2_mj.html#X78A08B4B82D9D83D"><span class="RefLink">2.4-6</span></a>)). In some cases it may be useful to check if <var class="Arg">G</var> is finite.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">R := SelfSimilarGroup("a=(a^-1*b,b^-1*a)(1,2), b=(a^-1,b^-1)");</span>
+&lt; a, b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">UR := UnderlyingAutomatonGroup(R);</span>
+&lt; a1, a2, a4, a5 &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IR := IsomorphicAutomGroup(R);</span>
+&lt; a1, a5 &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">hom := MonomorphismToAutomatonGroup(R);</span>
+MappingByFunction( &lt; a, b &gt;, &lt; a1, a5 &gt;, function( a ) ... end, function( b ) \
+... end )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">(a*b)^hom;</span>
+a1*a5
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreImagesRepresentative(hom, last);</span>
+a*b
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">List(GeneratorsOfGroup(UR), x -&gt; PreImagesRepresentative(hom, x));</span>
+[ a, a^-1*b, b^-1*a, b ]
+</pre></div>
+
+<p>All these operations work also for the subgroups of groups generated by <code class="code">SelfSimilarGroup</code>. (<code class="func">SelfSimilarGroup</code> (<a href="chap2_mj.html#X802078D97C8D7E50"><span class="RefLink">2.1-3</span></a>)).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := Group([b*a, a*b]);</span>
+&lt; b*a, a*b &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IT := IsomorphicAutomGroup(T);</span>
+&lt; a1, a4 &gt;
+</pre></div>
+
+<p>Note, that different groups have different <code class="code">UnderlyingAutomGroup</code> attributes. For example, the generator <code class="code">a1</code> of group <code class="code">IT</code> above is different from the generator <code class="code">a1</code> of group <code class="code">IR</code>.</p>
+
+<p><a id="X81DF62AD7C96E338" name="X81DF62AD7C96E338"></a></p>
+
+<h5>2.4-3 IsomorphicAutomSemigroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; IsomorphicAutomSemigroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>In case <var class="Arg">G</var> is finite-state returns a semigroup generated by automata, isomorphic to <var class="Arg">G</var>, which is a subsemigroup of <code class="code">UnderlyingAutomatonSemigroup</code>(<var class="Arg">G</var>) (see <code class="func">UnderlyingAutomatonSemigroup</code> (<a href="chap2_mj.html#X852BFEDF7A320ACE"><span class="RefLink">2.4-5</span></a>)). The natural isomorphism between <var class="Arg">G</var> and <code class="code">IsomorphicAutomSemigroup</code>(<var class="Arg">G</var>) is stored in the attribute <code class="code">MonomorphismToAutomatonSemigroup</code>(<var class="Arg">G</var>) (<code class="func">MonomorphismToAutomatonSemigroup</code> (<a href="chap2_mj.html#X83ECDFC17D3DBF8F"><span class="RefLink">2.4-7</span></a>)).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">R := SelfSimilarSemigroup("a=(1,1)[1,1], b=(a*c,1)(1,2), c=(1,a*b)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">UR := UnderlyingAutomatonSemigroup(R);</span>
+&lt; 1, a1, a3, a5, a6 &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IR := IsomorphicAutomSemigroup(R);</span>
+&lt; a1, a3, a5 &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">hom := MonomorphismToAutomatonSemigroup(R);</span>
+MappingByFunction( &lt; a, b, c &gt;, &lt; a1, a3, a5 &gt;, function( a ) ... end, functio\
+n( b ) ... end )
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">(a*b)^hom;</span>
+a1*a3
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">PreImagesRepresentative(hom, last);</span>
+a*b
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">List(GeneratorsOfSemigroup(UR), x -&gt; PreImagesRepresentative(hom, x));</span>
+[ 1, a, b, c, a*b ]
+</pre></div>
+
+<p>All these operations work also for the subsemigroups of semigroups generated by <code class="func">SelfSimilarSemigroup</code> (<a href="chap2_mj.html#X83161EDD791B84D5"><span class="RefLink">2.1-4</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">T := Semigroup([a*b, b^2]);</span>
+&lt; a*b, b^2 &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IT := IsomorphicAutomSemigroup(T);</span>
+&lt; a1, a4 &gt;
+</pre></div>
+
+<p>Note, that different semigroups have different <code class="code">UnderlyingAutomSemigroup</code> attributes. For example, the generator <code class="code">a1</code> of semigroup <code class="code">IT</code> above is different from the generator <code class="code">a1</code> of semigroup <code class="code">IR</code>.</p>
+
+<p><a id="X7878E4F67C06CD5F" name="X7878E4F67C06CD5F"></a></p>
+
+<h5>2.4-4 UnderlyingAutomatonGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UnderlyingAutomatonGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>In case <var class="Arg">G</var> is finite-state returns a self-similar closure of <var class="Arg">G</var> as a group generated by automaton. The natural monomorphism from <var class="Arg">G</var> to <code class="code">UnderlyingAutomatonGroup</code>(<var class="Arg">G</var>) is stored in the attribute <code class="code">MonomorphismToAutomatonGroup</code>(<var class="Arg">G</var>) (<code class="func">MonomorphismToAutomatonGroup</code> (<a href="chap2_mj.html#X78A08B4B82D9D83D"><span class="RefLink">2.4-6</span></a>)). If <var class="Arg">G</var> is created by <code class="func">SelfSimilarGroup</code> (<a href="chap2_mj.html#X802078D97C8D7E50"><span class="RefLink">2.1-3</span></a>), then the self-similar closure of <var class="Arg">G</var> coincides with <var class="Arg">G</var>, so one can use <code class="code">MonomorphismToAutomatonGroup</code>(<var class="Arg">G</var>) to get preimages of elements of <code class="code">UnderlyingAutomatonGroup</code>(<var class="Arg">G</var>) in <var class="Arg">G</var>. See the example for <code class="func">IsomorphicAutomGroup</code> (<a href="chap2_mj.html#X8433EB1C8376F012"><span class="RefLink">2.4-2</span></a>).</p>
+
+<p><a id="X852BFEDF7A320ACE" name="X852BFEDF7A320ACE"></a></p>
+
+<h5>2.4-5 UnderlyingAutomatonSemigroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UnderlyingAutomatonSemigroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>In case <var class="Arg">G</var> is finite-state returns a self-similar closure of <var class="Arg">G</var> as a semigroup generated by automaton. The natural monomorphism from <var class="Arg">G</var> to <code class="code">UnderlyingAutomatonSemigroup</code>(<var class="Arg">G</var>) is stored in the attribute <code class="code">MonomorphismToAutomatonSemigroup</code>(<var class="Arg">G</var>) (<code class="func">MonomorphismToAutomatonSemigroup</code> (<a href="chap2_mj.html#X83ECDFC17D3DBF8F"><span class="RefLink">2.4-7</span></a>)). If <var class="Arg">G</var> is created by <code class="func">SelfSimilarSemigroup</code> (<a href="chap2_mj.html#X83161EDD791B84D5"><span class="RefLink">2.1-4</span></a>), then the self-similar closure of <var class="Arg">G</var> coincides with <var class="Arg">G</var>, so one can use <code class="code">MonomorphismToAutomatonSemigroup</code>(<var class="Arg">G</var>) to get preimages of elements of <code class="code">UnderlyingAutomatonSemigroup</code>(<var class="Arg">G</var>) in <var class="Arg">G</var>. See the example for <code class="func">IsomorphicAutomSemigroup</code> (<a href="chap2_mj.html#X81DF62AD7C96E338"><span class="RefLink">2.4-3</span></a>).</p>
+
+<p><a id="X78A08B4B82D9D83D" name="X78A08B4B82D9D83D"></a></p>
+
+<h5>2.4-6 MonomorphismToAutomatonGroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MonomorphismToAutomatonGroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>In case <var class="Arg">G</var> is finite-state returns a monomorphism from <var class="Arg">G</var> into <code class="code">UnderlyingAutomatonGroup</code>(<var class="Arg">G</var>) (see <code class="func">UnderlyingAutomatonGroup</code> (<a href="chap2_mj.html#X7878E4F67C06CD5F"><span class="RefLink">2.4-4</span></a>)). If <var class="Arg">G</var> is created by <code class="func">SelfSimilarGroup</code> (<a href="chap2_mj.html#X802078D97C8D7E50"><span class="RefLink">2.1-3</span></a>), then one can use <code class="code">MonomorphismToAutomatonGroup</code>(<var class="Arg">G</var>) to get preimages of elements of <code class="code">UnderlyingAutomatonGroup</code>(<var class="Arg">G</var>) in <var class="Arg">G</var>. See the example for <code class="func">IsomorphicAutomGroup</code> (<a href="chap2_mj.html#X8433EB1C8376F012"><span class="RefLink">2.4-2</span></a>).</p>
+
+<p><a id="X83ECDFC17D3DBF8F" name="X83ECDFC17D3DBF8F"></a></p>
+
+<h5>2.4-7 MonomorphismToAutomatonSemigroup</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; MonomorphismToAutomatonSemigroup</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>In case <var class="Arg">G</var> is finite-state returns a monomorphism from <var class="Arg">G</var> into <code class="code">UnderlyingAutomatonSemigroup</code>(<var class="Arg">G</var>) (see <code class="func">UnderlyingAutomatonSemigroup</code> (<a href="chap2_mj.html#X852BFEDF7A320ACE"><span class="RefLink">2.4-5</span></a>)). If <var class="Arg">G</var> is created by <code class="code">SelfSimilarSemigroup</code> (see <code class="func">SelfSimilarSemigroup</code> (<a href="chap2_mj.html#X83161EDD791B84D5"><span class="RefLink">2.1-4</span></a>)), then one can use <code class="code">MonomorphismToAutomatonSemigroup</code>(<var class="Arg">G</var>) to get preimages of elements of <code class="code">UnderlyingAutomatonSemigroup</code>(<var class="Arg">G</var>) in <var class="Arg">G</var>. See the example for <code class="func">IsomorphicAutomSemigroup</code> (<a href="chap2_mj.html#X81DF62AD7C96E338"><span class="RefLink">2.4-3</span></a>).</p>
+
+<p><a id="X7F32275A86A81F9E" name="X7F32275A86A81F9E"></a></p>
+
+<h4>2.5 <span class="Heading">Contracting groups</span></h4>
+
+<p><a id="X86733C487FAF65DE" name="X86733C487FAF65DE"></a></p>
+
+<h5>2.5-1 GroupNucleus</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GroupNucleus</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Tries to compute the <var class="Arg">nucleus</var> (see the definition in <a href="chap1_mj.html#X78C542BE846C5241"><span class="RefLink">1.1</span></a>) of a self-similar group <var class="Arg">G</var>. Note that this set need not contain the original generators of <var class="Arg">G</var>. It uses <code class="func">FindNucleus</code> (<a href="chap2_mj.html#X812672F987AE878D"><span class="RefLink">2.3-18</span></a>) operation and behaves accordingly: if the group is not contracting it will loop forever. See also <code class="func">GeneratingSetWithNucleus</code> (<a href="chap2_mj.html#X7F9E9654874F1EAB"><span class="RefLink">2.5-2</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">GroupNucleus(Basilica);</span>
+[ 1, u, v, u^-1, v^-1, u^-1*v, v^-1*u ]
+</pre></div>
+
+<p><a id="X7F9E9654874F1EAB" name="X7F9E9654874F1EAB"></a></p>
+
+<h5>2.5-2 GeneratingSetWithNucleus</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GeneratingSetWithNucleus</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Tries to compute the generating set of a self-similar group <var class="Arg">G</var> that includes the original generators and the <var class="Arg">nucleus</var> (see <a href="chap1_mj.html#X78C542BE846C5241"><span class="RefLink">1.1</span></a>) of <var class="Arg">G</var>. It uses <code class="code">FindNucleus</code> operation and behaves accordingly: if the group is not contracting it will loop forever (modulo memory constraints, of course). See also <code class="func">GroupNucleus</code> (<a href="chap2_mj.html#X86733C487FAF65DE"><span class="RefLink">2.5-1</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">GeneratingSetWithNucleus(Basilica);</span>
+[ 1, u, v, u^-1, v^-1, u^-1*v, v^-1*u ]
+</pre></div>
+
+<p><a id="X8407B288836BA0B1" name="X8407B288836BA0B1"></a></p>
+
+<h5>2.5-3 GeneratingSetWithNucleusAutom</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; GeneratingSetWithNucleusAutom</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Computes the automaton of the generating set that includes the nucleus of a contracting group <var class="Arg">G</var>. See also <code class="func">GeneratingSetWithNucleus</code> (<a href="chap2_mj.html#X7F9E9654874F1EAB"><span class="RefLink">2.5-2</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">B_autom := GeneratingSetWithNucleusAutom(Basilica);</span>
+&lt;automaton&gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Display(B_autom);</span>
+a1 = (a1, a1), a2 = (a3, a1)(1,2), a3 = (a2, a1), a4 = (a1, a5)
+(1,2), a5 = (a4, a1), a6 = (a1, a7)(1,2), a7 = (a6, a1)(1,2)
+</pre></div>
+
+<p><a id="X7CEA344E7A1F1611" name="X7CEA344E7A1F1611"></a></p>
+
+<h5>2.5-4 ContractingLevel</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ContractingLevel</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Given a contracting group <var class="Arg">G</var> with generating set <span class="SimpleMath">\(N\)</span> that includes the nucleus, stored in <code class="code">GeneratingSetWithNucleus</code>(<var class="Arg">G</var>) (see <code class="func">GeneratingSetWithNucleus</code> (<a href="chap2_mj.html#X7F9E9654874F1EAB"><span class="RefLink">2.5-2</span></a>)) computes the minimal level <span class="SimpleMath">\(n\)</span>, such that for every vertex <span class="SimpleMath">\(v\)</span> of the <span class="SimpleMath">\(n\)</span>-th level and all <span class="SimpleMath">\(g, h \in N\)</span> the section <span class="SimpleMath">\(gh|_v \in N\)</span>.</p>
+
+<p>In the case if it is not known whether <var class="Arg">G</var> is contracting, it first tries to compute the nucleus. If <var class="Arg">G</var> happens to be noncontracting, it will loop forever. One can also use <code class="func">IsNoncontracting</code> (<a href="chap2_mj.html#X782D592B7C5EC722"><span class="RefLink">2.2-10</span></a>) or <code class="code">FindNucleus</code> (see <code class="func">FindNucleus</code> (<a href="chap2_mj.html#X812672F987AE878D"><span class="RefLink">2.3-18</span></a>)) directly.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ContractingLevel(Grigorchuk_Group);</span>
+1
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Basilica := AutomatonGroup( "u=(v,1)(1,2), v=(u,1)" );</span>
+&lt; u, v &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ContractingLevel(Basilica);</span>
+2
+</pre></div>
+
+<p><a id="X7A26007B7BF4B3A4" name="X7A26007B7BF4B3A4"></a></p>
+
+<h5>2.5-5 ContractingTable</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; ContractingTable</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;attribute&nbsp;)</td></tr></table></div>
+<p>Given a contracting group <var class="Arg">G</var> with a generating set <span class="SimpleMath">\(N\)</span> of size <span class="SimpleMath">\(k\)</span> that includes the nucleus, stored in <code class="code">GeneratingSetWithNucleus</code>(<var class="Arg">G</var>) (see <code class="func">GeneratingSetWithNucleus</code> (<a href="chap2_mj.html#X7F9E9654874F1EAB"><span class="RefLink">2.5-2</span></a>)) computes the <span class="SimpleMath">\(k\times k\)</span> table, whose [i][j]-th entry contains decomposition of <span class="SimpleMath">\(N\)</span>[i]<span class="SimpleMath">\(N\)</span>[j] on the <code class="code">ContractingLevel</code>(<var class="Arg">G</var>) level (see <code class="func">ContractingLevel</code> (<a href="chap2_mj.html#X7CEA344E7A1F1611"><span class="RefLink">2.5-4</span></a>)). By construction the sections of <span class="SimpleMath">\(N\)</span>[i]<span class="SimpleMath">\(N\)</span>[j] on this level belong to <span class="SimpleMath">\(N\)</span>. This table is used in the algorithm solving the word problem in polynomial time.</p>
+
+<p>In the case if it is not known whether <var class="Arg">G</var> is contracting it first tries to compute the nucleus. If <var class="Arg">G</var> happens to be noncontracting, it will loop forever. One can also use <code class="func">IsNoncontracting</code> (<a href="chap2_mj.html#X782D592B7C5EC722"><span class="RefLink">2.2-10</span></a>) or <code class="code">FindNucleus</code> (see <code class="func">FindNucleus</code> (<a href="chap2_mj.html#X812672F987AE878D"><span class="RefLink">2.3-18</span></a>)) directly.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ContractingTable(Grigorchuk_Group);</span>
+[ [ (1, 1), (1, 1)(1,2), (a, c), (a, d), (1, b) ], 
+  [ (1, 1)(1,2), (1, 1), (c, a)(1,2), (d, a)(1,2), (b, 1)(1,2) ], 
+  [ (a, c), (a, c)(1,2), (1, 1), (1, b), (a, d) ], 
+  [ (a, d), (a, d)(1,2), (1, b), (1, 1), (a, c) ], 
+  [ (1, b), (1, b)(1,2), (a, d), (a, c), (1, 1) ] ]
+</pre></div>
+
+<p><a id="X790776577E9DDAFD" name="X790776577E9DDAFD"></a></p>
+
+<h5>2.5-6 UseContraction</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; UseContraction</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; DoNotUseContraction</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>For a contracting automaton group <var class="Arg">G</var> these two operations determine whether to use the algorithm of polynomial complexity solving the word problem in the group. By default it is set to <var class="Arg">true</var> as soon as the nucleus of the group was computed. Sometimes when the nucleus is very big, the standard algorithm of exponential complexity is faster for short words, but this heavily depends on the group. Therefore the decision on which algorithm to use is left to the user. To use the exponential algorithm one can use the second operation <code class="code">DoNotUseContraction</code>(<var class="Arg">G</var>).</p>
+
+<p>Note also then in order to use the polynomial time algorithm the <code class="code">ContractingTable(G)</code> (see <code class="func">ContractingTable</code> (<a href="chap2_mj.html#X7A26007B7BF4B3A4"><span class="RefLink">2.5-5</span></a>)) has to be computed first, which takes some time when the nucleus is big. This attribute is computed automatically when the word problem is solved for the first time. This sometimes causes some delay.</p>
+
+<p>Below we provide an example which shows that both methods can be of use.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(b,b)(1,2), b=(c,a), c=(a,a)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsContracting(G);</span>
+true
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Size(GroupNucleus(G));</span>
+41
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ContractingLevel(G);</span>
+6
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">ContractingTable(G);; time;</span>
+4719
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">v := a*b*a*b^2*c*b*c*b^-1*a^-1*b^-1*a^-1;;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">w := b*c*a*b*a*b*c^-1*b^-2*a^-1*b^-1*a^-1;;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">UseContraction(G);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOne(Comm(v,w)); time;</span>
+true
+110
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindGroupRelations(G, 9);; time;</span>
+a^2
+b^2
+c^2
+(b*a*b*c*a)^2
+(b*(c*a)^2)^2
+(b*c*b*a*(b*c)^2*a)^2
+(b*(c*b*c*a)^2)^2
+11578
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">DoNotUseContraction(G);;</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">IsOne(Comm(v,w)); time;</span>
+true
+922
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">FindGroupRelations(G, 9);; time;</span>
+a^2
+b^2
+c^2
+(b*a*b*c*a)^2
+(b*(c*a)^2)^2
+(b*c*b*a*(b*c)^2*a)^2
+(b*(c*b*c*a)^2)^2
+23719
+</pre></div>
+
+<p><a id="X7CA8FCFD81AA1890" name="X7CA8FCFD81AA1890"></a></p>
+
+<h4>2.6 <span class="Heading">Rewriting Systems</span></h4>
+
+<p>It is possible to use basic relators in all computations performed in a self-similar group.</p>
+
+<p><a id="X7A36F7B887662AB3" name="X7A36F7B887662AB3"></a></p>
+
+<h5>2.6-1 AG_UseRewritingSystem</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AG_UseRewritingSystem</code>( <var class="Arg">G</var>[, <var class="Arg">setting</var>] )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Tells whether computations in the group <var class="Arg">G</var> should use a rewriting system. <var class="Arg">setting</var> defaults to <code class="keyw">true</code> if omitted. This function initially only tries to find involutions in <var class="Arg">G</var>. See <code class="func">AG_AddRelators</code> (<a href="chap2_mj.html#X86AC49B87A55D035"><span class="RefLink">2.6-2</span></a>) and <code class="func">AG_UpdateRewritingSystem</code> (<a href="chap2_mj.html#X813CEBC484D01A56"><span class="RefLink">2.6-3</span></a>) for the ways to add more relators.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Comm(a*b, b*a);</span>
+b^-1*a^-2*b^-1*a*b^2*a
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UseRewritingSystem(G);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Comm(a*b, b*a);</span>
+1
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UseRewritingSystem(G, false);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Comm(a*b, b*a);</span>
+b^-1*a^-2*b^-1*a*b^2*a
+</pre></div>
+
+<p><a id="X86AC49B87A55D035" name="X86AC49B87A55D035"></a></p>
+
+<h5>2.6-2 AG_AddRelators</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AG_AddRelators</code>( <var class="Arg">G</var>, <var class="Arg">relators</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Adds relators from the list <var class="Arg">relators</var> to the rewriting system used in <var class="Arg">G</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UseRewritingSystem(G);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">b*c;</span>
+b*c
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_AddRelators(G, [b*c*d]);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">b*c;</span>
+d
+</pre></div>
+
+<p>In some cases it's hard to find relations directly from the wreath recursion of a self-similar group (at least, there is no general algorithm). This function provides possibility to add relators manually. After that one can use <code class="func">AG_UpdateRewritingSystem</code> (<a href="chap2_mj.html#X813CEBC484D01A56"><span class="RefLink">2.6-3</span></a>) and <code class="func">AG_UseRewritingSystem</code> (<a href="chap2_mj.html#X7A36F7B887662AB3"><span class="RefLink">2.6-1</span></a>) to use these relators in computations. In the example below we consider a finite group <span class="SimpleMath">\(H\)</span>, in which <span class="SimpleMath">\(a=b\)</span>, but the standard algorithm is unable to solve the word problem. There are two solutions for that. One can manually add a relator, or one can ask if the group is finite (which does not stop generally if the group is infinite).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">H := SelfSimilarGroup("a=(a*b,1)(1,2), b=(1,b*a^-1)(1,2), c=(b, a*b)");</span>
+&lt; a, b, c &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_AddRelators(H, [a*b^-1]);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UseRewritingSystem(H);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">Order(a*c);</span>
+4
+</pre></div>
+
+<p><a id="X813CEBC484D01A56" name="X813CEBC484D01A56"></a></p>
+
+<h5>2.6-3 AG_UpdateRewritingSystem</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AG_UpdateRewritingSystem</code>( <var class="Arg">G</var>, <var class="Arg">maxlen</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Tries to find new relators of length up to <var class="Arg">maxlen</var> and adds them into the rewriting system. It can also be used after introducing new relators via <code class="func">AG_AddRelators</code> (<a href="chap2_mj.html#X86AC49B87A55D035"><span class="RefLink">2.6-2</span></a>).</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UseRewritingSystem(G);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">b*c;</span>
+b*c
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UpdateRewritingSystem(G, 3);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">b*c;</span>
+d
+</pre></div>
+
+<p><a id="X83F4BA3E8617790F" name="X83F4BA3E8617790F"></a></p>
+
+<h5>2.6-4 AG_RewritingSystemRules</h5>
+
+<div class="func"><table class="func" width="100%"><tr><td class="tdleft"><code class="func">&#8227; AG_RewritingSystemRules</code>( <var class="Arg">G</var> )</td><td class="tdright">(&nbsp;operation&nbsp;)</td></tr></table></div>
+<p>Returns the list of rules used in the rewriting system of group <var class="Arg">G</var>.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">G := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");</span>
+&lt; a, b, c, d &gt;
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_UseRewritingSystem(G);</span>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">AG_RewritingSystemRules(G);</span>
+[ [ a^2, &lt;identity ...&gt; ], [ b^2, &lt;identity ...&gt; ], [ c^2, &lt;identity ...&gt; ], 
+  [ d^2, &lt;identity ...&gt; ], [ A, a ], [ B, b ], [ C, c ], [ D, d ] ]
+</pre></div>
+
+
+<div class="chlinkprevnextbot">&nbsp;<a href="chap0_mj.html">[Top of Book]</a>&nbsp;  <a href="chap0_mj.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap1_mj.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap3_mj.html">[Next Chapter]</a>&nbsp;  </div>
+
+
+<div class="chlinkbot"><span class="chlink1">Goto Chapter: </span><a href="chap0_mj.html">Top</a>  <a href="chap1_mj.html">1</a>  <a href="chap2_mj.html">2</a>  <a href="chap3_mj.html">3</a>  <a href="chap4_mj.html">4</a>  <a href="chap5_mj.html">5</a>  <a href="chapBib_mj.html">Bib</a>  <a href="chapInd_mj.html">Ind</a>  </div>
+
+<hr />
+<p class="foot">generated by <a href="https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc">GAPDoc2HTML</a></p>
+</body>
+</html>

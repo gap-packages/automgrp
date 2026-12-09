@@ -7,8 +7,8 @@ SetPackageInfo(rec(
 
 PackageName := "AutomGrp",
 Subtitle := "Automata groups",
-Version := "1.3.3",
-Date := "08/01/2025", # dd/mm/yyyy format
+Version := "1.4.0",
+Date := "08/12/2026", # dd/mm/yyyy format
 License := "MIT",
 
 Persons := [

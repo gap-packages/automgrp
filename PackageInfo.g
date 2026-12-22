@@ -27,7 +27,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "dmytro.savchuk@gmail.com",
-    WWWHome       := "http://savchuk.myweb.usf.edu/",
+    WWWHome       := "https://dsavchuk.github.io/",
     PostalAddress := Concatenation( [
                        "Dept of Mathematics and Statistics\n",
                        "University of South Florida\n",

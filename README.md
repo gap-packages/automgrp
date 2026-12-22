@@ -26,7 +26,7 @@ Department of Mathematics and Statistics
 University of South Florida
 Tampa, FL, 33620
 e-mail: dmytro.savchuk@gmail.com
-www: http://savchuk.myweb.usf.edu/
+www: https://dsavchuk.github.io/
 
 
 Installing the AutomGrp package

@@ -63,7 +63,7 @@ InstallSubsetMaintenance(TopDegreeOfTree, IsCollection, IsCollection);
 ##  <ManSection>
 ##  <Oper Name="DegreeOfLevel" Arg="obj, lev"/>
 ##  <Description>
-##  Returns degree of the tree on the level <A>lev</A>.
+##  Returns the degree of the tree on the level <A>lev</A>.
 ##  </Description>
 ##  </ManSection>
 ##  <#/GAPDoc>

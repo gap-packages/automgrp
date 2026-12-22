@@ -115,7 +115,7 @@ false
 <#Include Label="selfsim:IsFiniteState">
 <#Include Label="AllSections">
 <P/>
-See also operation <Ref Func="MealyAutomaton"/>, which allows to construct
+See also operation <Ref Func="MealyAutomaton"/>, which allows one to construct
 a Mealy automaton whose states are the sections of given tree homomorphism and which
 encodes its action on the tree.
 </Section>

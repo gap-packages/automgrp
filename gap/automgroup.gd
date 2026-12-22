@@ -61,7 +61,7 @@ InstallTrueMethod(IsInvertibleAutomCollection, IsAutomGroup);
 ##  <P/>
 ##  If the optional argument <A>bind_vars</A> is <K>false</K> the names of generators of the group are not assigned
 ##  to the global variables. The default value is <K>true</K>. One can use
-##  <C>AssignGeneratorVariables</C> function to assign these names later, if they were not assigned
+##  the <C>AssignGeneratorVariables</C> function to assign these names later, if they were not assigned
 ##  when the group was created.
 ##  <Example><![CDATA[
 ##  gap> AutomatonGroup("a=(a,b), b=(a, b)(1,2)");

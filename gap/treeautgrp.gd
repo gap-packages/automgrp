@@ -47,7 +47,7 @@ DeclareOperation("TreeAutomorphismGroup", [IsTreeAutomorphismGroup, IsPermGroup]
 ##  <ManSection>
 ##  <Prop Name="IsFractal" Arg="G"/>
 ##  <Description>
-##  Returns whether the group <A>G</A> is fractal (also called as <A>self-replicating</A>). In other
+##  Returns whether the group <A>G</A> is fractal (also called <A>self-replicating</A>). In other
 ##  words, if <A>G</A> acts transitively on the first level and for any vertex <M>v</M> of the tree
 ##  the projection of the stabilizer of <M>v</M> in <A>G</A>
 ##  on this vertex coincides with the whole group <A>G</A>.
@@ -96,7 +96,7 @@ InstallTrueMethod(IsFractal, IsFractalByWords);
 ##  For a given finite self-similar group <A>G</A> determines the smallest level of
 ##  the tree, where <A>G</A> acts faithfully, i.e. the stabilizer of this level in <A>G</A>
 ##  is trivial. The idea here is that for a self-similar group all nontrivial level
-##  stabilizers are different. If <A>max_lev</A> is given it finds only first <A>max_lev</A>
+##  stabilizers are different. If <A>max_lev</A> is given it finds only the first <A>max_lev</A>
 ##  quotients by stabilizers and if all of them have different size it returns <K>fail</K>.
 ##  If <A>G</A> is infinite and <A>max_lev</A> is not specified it will loop forever.
 ##  <P/>

@@ -156,7 +156,7 @@ DeclareAttribute("UnderlyingFreeGroup", IsAutomSemigroup);
 ##  gap> Display(A);
 ##  a1 = (a1, a2)[ 1, 1 ], a2 = (a2, a2)[ 2, 1 ]
 ##  ]]></Example>
-##  For a subgroup of Basilica group we get the automaton generating Basilica group.
+##  For a subgroup of the Basilica group we get the automaton generating the Basilica group.
 ##  <Example><![CDATA[
 ##  gap> H := Group([u*v^-1,v^2]);
 ##  < u*v^-1, v^2 >

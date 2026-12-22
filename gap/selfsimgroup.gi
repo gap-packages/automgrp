@@ -416,7 +416,7 @@ end);
 ##  different size it returns <K>fail</K>.
 ##  If <A>G</A> is infinite and <A>max_lev</A> is not specified it will loop forever.
 ##  <P/>
-##  For example, consider a subgroup <M>\langle a, b\rangle</M> of Grigorchuk group.
+##  For example, consider a subgroup <M>\langle a, b\rangle</M> of the Grigorchuk group.
 ##  <Example><![CDATA[
 ##  gap> Grigorchuk_Group := AutomatonGroup("a=(1,1)(1,2),b=(a,c),c=(a,d),d=(1,b)");
 ##  < a, b, c, d >

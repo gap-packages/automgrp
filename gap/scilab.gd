@@ -18,7 +18,7 @@
 ##  <Func Name="PlotSpectraPermsInScilab" Arg="perms, perm_deg, round, stacksize, output_file"/>
 ##  <Description>
 ##  Writes the <A>perms</A> as matrices into a file in Scilab format, and makes
-##  Scilab compute and plot the spectra of resulting Markov operator (namely,
+##  Scilab compute and plot the spectra of the resulting Markov operator (namely,
 ##  the average of the matrices).
 ##  <A>round</A> is a magical number, 7 by default. <A>stacksize</A> is another magical
 ##  number which might need to be used if Scilab can't handle the matrices:

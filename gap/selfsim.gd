@@ -90,7 +90,7 @@ DeclareOperation("StatesWords", [IsSelfSim]);
 ##  infinitely many different sections).
 ##  <P/>
 ##  See also <Ref Func="AllSections"/> for the list of all sections and
-##  <Ref Func="MealyAutomaton"/>, which allows to construct
+##  <Ref Func="MealyAutomaton"/>, which allows one to construct
 ##  a Mealy automaton whose states are the sections of <A>a</A> and which
 ##  encodes its action on the tree.
 ##  <Example><![CDATA[
